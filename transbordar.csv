@@ -123,7 +123,7 @@
 123844;37;São Paulo;São Paulo;Piauí;0;1;1;25;Parda;Ensino Médio Incompleto
 124636;54;São Paulo;São Paulo;Piauí;0;0;0;48;Branca;Ensino Médio Completo
 124809;57;São Paulo;São Paulo;Pará;;;;53;Parda;Ensino Fundamental Completo
-126253;45;São Paulo;São Paulo;Pernambuco;0;0;1;34;Branca;Não Consta
+126253;45;São Paulo;São Paulo;Pernambuco;0;0;1;34;Branca;
 126398;34;NA;Londres;Pará;0;0;1;22;Parda;Ensino Médio Completo
 126814;40;São Paulo;São Paulo;Rio de Janeiro;0;0;1;29;Branca;Ensino Médio Completo
 127152;38;São Paulo;São Paulo;Pará;0;1;1;27;Parda;Ensino Fundamental Incompleto
@@ -176,7 +176,7 @@
 182179;33;São Paulo;São Paulo;São Paulo;0;1;1;25;Parda;Ensino Superior Completo
 182802;28;Minas Gerais;Vespasiano;Piauí;0;1;1;20;Branca;Ensino Fundamental Incompleto
 183349;28;São Paulo;São Paulo;São Paulo;0;0;1;20;Branca;Ensino Médio Incompleto
-184290;31;Rio Grande do Sul;Porto Alegre;Pará;0;1;1;23;Parda;Não Consta
+184290;31;Rio Grande do Sul;Porto Alegre;Pará;0;1;1;23;Parda;
 185095;43;São Paulo;São Paulo;Amazonas;0;0;1;35;Parda;Ensino Superior Incompleto
 186520;32;São Paulo;são paulo;Amazonas;0;0;1;25;Parda;Ensino Fundamental Incompleto
 188517;33;São Paulo;;;0;0;0;24;Branca;Ensino Médio Completo
@@ -211,7 +211,7 @@
 209084;36;São Paulo;São Paulo;Maranhão;0;1;1;32;Parda;Ensino Médio Incompleto
 209094;37;São Paulo;São Paulo;Rio de Janeiro;1;1;1;22;Parda;Ensino Fundamental Incompleto
 209861;48;São Paulo;São Paulo;São Paulo;0;1;1;19;Parda;Ensino Médio Incompleto
-210284;35;São Paulo;Osasco;Ceará;0;;0;29;Parda;Pós Graduação (Especialização, MBA, Mestrado e/ou Doutorado)
+210284;35;São Paulo;Osasco;Ceará;0;;0;29;Parda;Pós Graduação 
 210892;26;São Paulo;São Paulo;Amazonas;0;1;1;18;Parda;Ensino Médio Completo
 212362;51;São Paulo;São Paulo;São Paulo;0;;0;40;Parda;Ensino Fundamental Incompleto
 212723;32;São Paulo;São Paulo;Maranhão;0;;0;20;Parda;Ensino Fundamental Completo
@@ -236,7 +236,7 @@
 227095;49;São Paulo;SÃO PAULO;Amazonas;0;;0;36;Amarela;Ensino Fundamental Incompleto
 229727;37;São Paulo;São Paulo;São Paulo;0;;;32;Parda;Ensino Médio Completo
 231000;30;São Paulo;São Paulo;Rio de Janeiro;0;;0;23;Parda;Ensino Superior Incompleto
-231289;42;São Paulo;SÃO PAULO;Bahia;0;;;31;Amarela;Pós Graduação (Especialização, MBA, Mestrado e/ou Doutorado)
+231289;42;São Paulo;SÃO PAULO;Bahia;0;;;31;Amarela;Pós Graduação 
 231855;38;São Paulo;São Paulo;Ceará;0;;0;32;Branca;Ensino Médio Completo
 236363;25;São Paulo;São Paulo;Bahia;0;1;1;21;Parda;Ensino Médio Completo
 237203;31;São Paulo;São Paulo;Maranhão;1;1;1;24;Branca;Ensino Médio Completo
