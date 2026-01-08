@@ -1,301 +1,301 @@
-﻿id_crt;idade_atual;uf_residencia;mun_residencia;estado_de_nascimento;falha_atual;falha_previa;abandono_documentado;idade_diagnostico
-1788;67;São Paulo;São Paulo;Pernambuco;0;0;0;42
-3148;65;São Paulo;São Paulo;São Paulo;0;1;1;28
-15645;64;São Paulo;São Paulo;Bahia;0;0;0;31
-15871;65;São Paulo;São Paulo;São Paulo;0;1;1;24
-16618;48;São Paulo;;;0;1;1;27
-17306;57;São Paulo;São Paulo;Piauí;0;1;1;27
-17607;66;São Paulo;São Paulo;Amazonas;0;1;0;35
-19917;68;São Paulo;São Paulo;Piauí;0;1;0;38
-20663;54;São Paulo;São Paulo;Paraná;0;0;0;24
-22118;66;São Paulo;São Paulo;São Paulo;0;1;0;37
-22335;59;São Paulo;Santo André;São Paulo;0;1;0;31
-24590;75;São Paulo;São Paulo;Rio de Janeiro;0;1;0;46
-24914;60;São Paulo;Osasco;São Paulo;0;1;1;30
-25606;76;São Paulo;São Paulo;Minas Gerais;0;1;1;36
-27396;54;São Paulo;São Paulo;São Paulo;0;0;0;41
-28913;63;São Paulo;São Paulo;Maranhão;0;1;0;36
-29005;51;São Paulo;São Paulo;Ceará;1;0;1;39
-29093;50;São Paulo;São Paulo;Pará;0;1;1;23
-29629;73;São Paulo;São paulo;São Paulo;0;1;1;46
-29741;50;São Paulo;São Paulo;Maranhão;0;0;0;23
-30386;63;São Paulo;São Paulo;São Paulo;0;0;0;29
-30590;45;São Paulo;São Bernardo do Campo;São Paulo;0;0;0;19
-30930;69;São Paulo;São Paulo;São Paulo;0;;0;43
-32201;63;São Paulo;Sao Paulo;São Paulo;0;1;1;38
-32568;45;São Paulo;São Paulo;São Paulo;0;1;1;31
-33416;58;São Paulo;São Paulo;São Paulo;0;0;0;20
-33946;58;São Paulo;Sao Paulo;Ceará;0;1;1;32
-36259;53;São Paulo;São Paulo;Pará;0;0;0;36
-37310;52;São Paulo;São Paulo;Pernambuco;1;1;1;28
-37758;48;São Paulo;São Paulo;Bahia;0;0;0;24
-38791;52;São Paulo;São Paulo;São Paulo;1;0;0;24
-39055;60;São Paulo;;;0;0;0;43
-41884;46;São Paulo;São Paulo;Amazonas;0;1;1;26
-43233;53;Pernambuco;Recife;Pernambuco;0;1;1;29
-44029;46;São Paulo;São Paulo;Paraná;0;0;0;23
-44047;41;São Paulo;São Paulo;São Paulo;0;0;0;26
-44523;51;São Paulo;São Paulo;São Paulo;0;0;0;27
-46290;51;São Paulo;São Paulo;Pernambuco;0;0;1;29
-47423;65;São Paulo;Sao Paulo;Rio Grande do Sul;0;0;0;41
-51793;47;São Paulo;Cidade Nautica - Sao Vicente;Pernambuco;0;1;1;25
-53413;43;São Paulo;São Paulo;Minas Gerais;0;0;0;31
-54451;62;São Paulo;São Paulo;Minas Gerais;1;0;1;41
-56911;55;São Paulo;São Paulo;Pernambuco;0;0;;34
-57989;57;São Paulo;Mauá;São Paulo;0;0;1;57
-58370;41;São Paulo;São Paulo;São Paulo;0;0;0;21
-58836;36;São Paulo;São Paulo;São Paulo;0;1;1;15
-60014;57;São Paulo;São paulo;Rio de Janeiro;0;1;1;38
-60533;51;São Paulo;Diadema;São Paulo;0;0;0;31
-62940;47;São Paulo;São Paulo;São Paulo;0;0;1;23
-63050;58;São Paulo;São Paulo;Minas Gerais;0;0;0;31
-63381;61;São Paulo;São Paulo;Rio Grande do Sul;0;;0;20
-65894;49;São Paulo;Sao Paulo;São Paulo;0;0;;30
-66530;57;São Paulo;Maua;Rio Grande do Norte;0;1;1;38
-67139;52;São Paulo;São Paulo;São Paulo;0;0;0;34
-69537;46;São Paulo;São Paulo;São Paulo;;1;1;23
-72565;47;São Paulo;SÃO PAULO;São Paulo;0;0;0;30
-73424;36;São Paulo;São Paulo;Pará;0;0;0;18
-75220;62;São Paulo;Bauru;São Paulo;0;0;0;33
-75821;47;São Paulo;São Paulo;São Paulo;1;1;1;29
-76618;48;São Paulo;;;0;1;0;28
-76963;39;São Paulo;São Paulo;São Paulo;0;1;1;25
-77617;45;Pernambuco;Recife;Minas Gerais;0;1;1;22
-79190;43;São Paulo;São Paulo;São Paulo;0;0;0;29
-79250;44;São Paulo;São Paulo;São Paulo;0;0;0;23
-79292;53;São Paulo;São Paulo;Ceará;0;0;0;36
-79386;52;São Paulo;São Paulo;São Paulo;0;1;1;26
-79402;51;São Paulo;São Paulo;São Paulo;0;0;0;30
-79661;55;São Paulo;São Paulo;Bahia;0;0;0;39
-80013;53;São Paulo;São Paulo;São Paulo;0;0;0;25
-80082;33;São Paulo;São Paulo;São Paulo;0;0;0;27
-81873;45;São Paulo;São Paulo;Ceará;0;0;0;22
-82501;47;São Paulo;São Paulo;Ceará;0;1;0;32
-82702;42;São Paulo;São Paulo;Amazonas;0;1;0;25
-83643;46;São Paulo;São Paulo;Pará;0;0;0;43
-83679;36;São Paulo;São Paulo;São Paulo;0;0;1;25
-83980;56;São Paulo;São Paulo;São Paulo;0;0;0;46
-84509;43;São Paulo;São Paulo;São Paulo;1;1;1;26
-84829;47;São Paulo;São Paulo;São Paulo;0;0;0;32
-86055;44;São Paulo;São Paulo;Amazonas;0;0;0;29
-86236;36;São Paulo;São Paulo;São Paulo;0;0;1;30
-86688;38;São Paulo;São Paulo;Amazonas;0;1;1;23
-87390;43;São Paulo;São Paulo;São Paulo;0;1;0;23
-87497;43;São Paulo;são paulo;Pará;0;0;0;29
-87918;51;São Paulo;São Paulo;Paraná;0;0;0;40
-87919;49;São Paulo;São Paulo;Rio Grande do Norte;1;0;1;35
-88364;35;São Paulo;São Paulo;Amazonas;0;0;1;20
-88407;39;São Paulo;São Paulo;São Paulo;0;0;0;32
-89145;45;São Paulo;São Paulo;Ceará;0;0;1;27
-89547;37;São Paulo;São Paulo;São Paulo;0;0;0;32
-89643;42;São Paulo;;;0;0;;28
-89807;41;São Paulo;São Paulo;Rio de Janeiro;0;1;1;26
-89937;57;São Paulo;São Paulo;São Paulo;0;1;;21
-92548;35;São Paulo;São Paulo;Rondônia;0;0;0;22
-94457;42;São Paulo;São Paulo;São Paulo;0;0;0;35
-94458;39;São Paulo;Suzano;São Paulo;0;0;0;27
-94557;46;São Paulo;São Paulo;Bahia;0;0;1;27
-96742;48;São Paulo;são paulo;Ceará;0;0;0;27
-98276;37;São Paulo;São Paulo;Bahia;0;0;0;25
-99836;56;São Paulo;São Paulo;São Paulo;0;;;39
-103931;35;São Paulo;São Paulo;Piauí;0;0;0;21
-104816;66;São Paulo;São Paulo;Espírito Santo;0;1;0;37
-105650;39;São Paulo;São Paulo;Ceará;0;0;1;24
-107487;38;São Paulo;Jaú;São Paulo;0;1;1;18
-107977;37;São Paulo;São Paulo;São Paulo;0;0;0;26
-108447;43;São Paulo;São Paulo;São Paulo;0;0;0;29
-109661;58;São Paulo;São Paulo;São Paulo;0;0;1;43
-110029;63;São Paulo;São Paulo;Bahia;0;0;1;30
-111561;37;São Paulo;São Paulo;Pernambuco;0;0;0;23
-112482;42;São Paulo;São Paulo;Tocantins;0;1;1;30
-113033;46;São Paulo;São Paulo;Ceará;0;0;1;36
-113257;39;São Paulo;São Paulo;Pernambuco;0;0;0;28
-113550;49;São Paulo;Maua;Ceará;0;1;;23
-114183;42;São Paulo;SÃO PAULO;São Paulo;0;0;1;29
-115594;47;São Paulo;São Paulo;Pará;0;0;1;20
-117561;35;São Paulo;São Paulo;São Paulo;0;0;0;26
-118764;53;São Paulo;São Paulo;Minas Gerais;0;0;0;19
-119840;47;São Paulo;São Paulo;Paraíba;0;1;1;35
-120232;36;São Paulo;São Paulo;Pará;0;1;1;24
-122849;46;São Paulo;São Paulo;São Paulo;1;0;0;23
-122922;54;São Paulo;São Paulo;São Paulo;1;1;1;40
-123398;51;São Paulo;São Paulo;Paraíba;;;0;30
-123844;37;São Paulo;São Paulo;Piauí;0;1;1;25
-124636;54;São Paulo;São Paulo;Piauí;0;0;0;48
-124809;57;São Paulo;São Paulo;Pará;;;;53
-126253;45;São Paulo;São Paulo;Pernambuco;0;0;1;34
-126398;34;NA;Londres;Pará;0;0;1;22
-126814;40;São Paulo;São Paulo;Rio de Janeiro;0;0;1;29
-127152;38;São Paulo;São Paulo;Pará;0;1;1;27
-128133;41;São Paulo;São Paulo;Amazonas;0;0;1;29
-129988;34;São Paulo;São Paulo;Pará;0;0;0;28
-130505;33;São Paulo;São Paulo;Amazonas;1;0;1;26
-131259;32;São Paulo;são paulo;Goiás;0;0;1;15
-131693;43;São Paulo;São Paulo;Amazonas;0;0;0;39
-132206;37;São Paulo;São Paulo;São Paulo;0;0;0;30
-133017;30;São Paulo;São Paulo;Amazonas;0;1;1;20
-133662;31;São Paulo;SÃO PAULO;Pará;0;0;1;20
-134248;39;São Paulo;São Paulo;Pará;0;1;1;39
-134320;44;São Paulo;São Paulo;São Paulo;0;0;0;32
-134577;41;São Paulo;SãoPaulo;São Paulo;0;1;0;30
-134708;56;São Paulo;Carapicuiba;Bahia;0;;;34
-135038;33;São Paulo;São Paulo;Maranhão;0;0;0;29
-135153;50;São Paulo;São Paulo;São Paulo;0;1;1;39
-135845;35;São Paulo;São Paulo;Ceará;0;0;;25
-136096;37;Bahia;São Paulo;São Paulo;0;0;0;26
-136775;37;São Paulo;São Paulo;Pará;0;1;1;26
-136907;47;São Paulo;Itapevi;São Paulo;0;0;0;36
-137774;52;São Paulo;São Paulo;Maranhão;0;1;1;42
-138697;33;São Paulo;São Caetano do Sul;São Paulo;0;0;1;23
-141065;46;São Paulo;São Paulo;Pernambuco;0;0;0;34
-143749;37;São Paulo;;;0;0;0;34
-144266;28;São Paulo;São Paulo;Alagoas;1;0;1;21
-147133;35;São Paulo;São Paulo;São Paulo;0;0;1;23
-148941;45;São Paulo;Santos;Alagoas;0;0;0;35
-149871;31;São Paulo;São Paulo;Ceará;0;1;1;27
-151969;38;São Paulo;São Paulo;Pará;0;1;1;32
-154901;31;São Paulo;São Paulo;Amapá;1;1;1;21
-155054;37;São Paulo;;;0;0;0;27
-156008;28;São Paulo;São Paulo;São Paulo;0;0;;20
-157985;34;São Paulo;São Paulo;Amazonas;0;1;1;24
-160028;36;São Paulo;São Paulo;Mato Grosso;0;0;0;27
-161197;36;São Paulo;São Paulo;Pará;0;0;1;24
-161926;38;São Paulo;São Paulo;Rio Grande do Sul;0;1;0;19
-162849;37;São Paulo;são paulo;Maranhão;0;0;0;20
-163465;42;São Paulo;São Paulo;Paraná;0;0;0;26
-164089;40;São Paulo;São Paulo;Ceará;1;1;1;21
-164318;29;São Paulo;São Paulo;Pará;1;1;1;20
-164329;33;São Paulo;são paulo;Amazonas;0;0;;23
-168297;44;São Paulo;São Paulo;Pará;0;1;1;29
-172940;59;São Paulo;São Paulo;Bahia;0;;;32
-173062;34;São Paulo;São Paulo;Acre;0;0;0;28
-174716;29;São Paulo;Santo Andre;Amazonas;1;1;0;21
-175455;28;São Paulo;São Paulo;Pará;0;0;1;19
-175694;41;São Paulo;São Paulo;Pará;0;0;0;33
-180298;45;São Paulo;São Paulo;Amazonas;0;0;0;40
-182179;33;São Paulo;São Paulo;São Paulo;0;1;1;25
-182802;28;Minas Gerais;Vespasiano;Piauí;0;1;1;20
-183349;28;São Paulo;São Paulo;São Paulo;0;0;1;20
-184290;31;Rio Grande do Sul;Porto Alegre;Pará;0;1;1;23
-185095;43;São Paulo;São Paulo;Amazonas;0;0;1;35
-186520;32;São Paulo;são paulo;Amazonas;0;0;1;25
-188517;33;São Paulo;;;0;0;0;24
-189520;27;São Paulo;São Paulo;São Paulo;0;0;0;20
-191041;27;São Paulo;São Paulo;Sergipe;0;0;0;25
-192184;25;São Paulo;São Paulo;Sergipe;0;0;1;18
-192818;29;São Paulo;São Paulo;Alagoas;0;0;0;22
-195046;33;São Paulo;São Paulo;São Paulo;0;1;1;20
-196330;44;São Paulo;São Paulo;São Paulo;0;0;0;37
-196454;31;São Paulo;São Paulo ;Pernambuco;0;0;0;26
-196531;36;São Paulo;São Paulo;Maranhão;0;1;1;30
-196630;32;São Paulo;São Paulo;Pará;0;0;0;32
-197473;26;São Paulo;São Paulo;Amazonas;0;1;1;19
-197528;37;São Paulo;são paulo;São Paulo;0;0;0;33
-197803;31;São Paulo;São Paulo;São Paulo;0;1;1;22
-197842;29;São Paulo;São Paulo;Ceará;0;0;0;22
-198000;55;São Paulo;Sao Paulo;Pernambuco;0;0;0;48
-199059;28;São Paulo;São Paulo;Maranhão;0;0;1;17
-199286;43;São Paulo;São Paulo;Amazonas;1;1;1;35
-199329;25;São Paulo;São Paulo;Amazonas;0;0;1;17
-199746;41;São Paulo;São Paulo;Amapá;0;1;0;34
-199758;56;São Paulo;Magda;São Paulo;0;1;1;56
-199790;48;São Paulo;São Paulo;São Paulo;;;0;41
-200459;32;São Paulo;São Paulo;Pará;0;1;1;21
-201883;42;São Paulo;São Paulo;Pernambuco;0;;0;32
-202902;27;São Paulo;São Paulo;Piauí;0;;0;22
-203265;49;São Paulo;São Paulo;São Paulo;0;;0;43
-204748;41;São Paulo;São Paulo;Minas Gerais;0;1;1;24
-205286;30;São Paulo;São Caetano do Sul;Pará;0;;1;20
-205787;30;São Paulo;São Paulo;São Paulo;0;;0;23
-208851;37;São Paulo;São Paulo;Rio de Janeiro;0;;0;32
-209084;36;São Paulo;São Paulo;Maranhão;0;1;1;32
-209094;37;São Paulo;São Paulo;Rio de Janeiro;1;1;1;22
-209861;48;São Paulo;São Paulo;São Paulo;0;1;1;19
-210284;35;São Paulo;Osasco;Ceará;0;;0;29
-210892;26;São Paulo;São Paulo;Amazonas;0;1;1;18
-212362;51;São Paulo;São Paulo;São Paulo;0;;0;40
-212723;32;São Paulo;São Paulo;Maranhão;0;;0;20
-213169;26;São Paulo;São Paulo;Minas Gerais;1;1;0;21
-216172;34;São Paulo;São Paulo;Amazonas;0;;0;26
-217217;42;São Paulo;São Paulo;São Paulo;0;;0;31
-217291;31;São Paulo;São Paulo;Minas Gerais;0;;0;26
-218545;39;São Paulo;São Paulo;Pernambuco;0;;1;33
-219512;36;São Paulo;São Paulo;Ceará;1;1;1;31
-219930;42;São Paulo;São Paulo;Minas Gerais;0;;0;33
-220274;31;São Paulo;São Paulo;Bahia;1;1;1;22
-220482;29;São Paulo;São Paulo;Rio de Janeiro;0;;0;22
-221521;29;São Paulo;São Paulo;Rio de Janeiro;0;;1;19
-221610;53;São Paulo;São Paulo;São Paulo;1;1;1;28
-221766;35;São Paulo;São Paulo;São Paulo;0;1;0;30
-222520;29;São Paulo;São Paulo;São Paulo;0;;1;24
-222584;27;São Paulo;São Paulo;São Paulo;1;1;0;20
-222690;29;São Paulo;São Paulo;Pará;0;;0;24
-223640;57;São Paulo;São Paulo;Bahia;0;;1;21
-224842;40;São Paulo;São Paulo;Amazonas;0;;0;25
-224972;40;São Paulo;São Paulo;Pará;1;1;1;35
-227095;49;São Paulo;SÃO PAULO;Amazonas;0;;0;36
-229727;37;São Paulo;São Paulo;São Paulo;0;;;32
-231000;30;São Paulo;São Paulo;Rio de Janeiro;0;;0;23
-231289;42;São Paulo;SÃO PAULO;Bahia;0;;;31
-231855;38;São Paulo;São Paulo;Ceará;0;;0;32
-236363;25;São Paulo;São Paulo;Bahia;0;1;1;21
-237203;31;São Paulo;São Paulo;Maranhão;1;1;1;24
-238196;24;São Paulo;São Paulo;Amazonas;0;;1;21
-238967;40;São Paulo;São Paulo;Pará;0;;1;30
-239291;48;São Paulo;São Paulo;Amazonas;1;1;1;24
-239616;51;São Paulo;São Paulo;São Paulo;;;0;24
-240002;35;São Paulo;são paulo;Minas Gerais;0;1;1;26
-240253;30;São Paulo;São Paulo;Rio Grande do Norte;1;;1;27
-241267;36;São Paulo;São Paulo;Minas Gerais;0;1;1;25
-242227;48;São Paulo;São Paulo;Ceará;0;1;0;41
-242390;31;São Paulo;São Paulo;Amazonas;0;;1;23
-243137;24;São Paulo;São Paulo;Amazonas;0;1;1;21
-244544;29;São Paulo;São Paulo;Rio Grande do Norte;0;1;;20
-245205;27;São Paulo;São Paulo;Pará;1;1;1;19
-246340;20;São Paulo;São Paulo;Pará;1;;1;17
-246606;29;São Paulo;São Paulo;Paraíba;0;;0;27
-247050;33;São Paulo;São Paulo;Ceará;0;;0;18
-247195;32;São Paulo;Sao Paulo;Amazonas;0;;0;30
-247201;30;São Paulo;São Paulo;Acre;0;;0;26
-247286;37;São Paulo;franco da rocha;Pará;0;;0;34
-247694;36;São Paulo;São Paulo;Amazonas;0;;0;22
-248754;32;São Paulo;São Paulo;São Paulo;1;;1;29
-249242;41;São Paulo;São Paulo;Pernambuco;0;;0;38
-249445;47;São Paulo;São Paulo;Alagoas;0;;0;45
-250417;26;São Paulo;São Paulo;Ceará;1;;1;22
-250939;30;São Paulo;Carapicuiba;Piauí;1;1;1;28
-251260;34;São Paulo;São Paulo;São Paulo;0;;0;29
-251295;34;São Paulo;São Paulo;São Paulo;0;;0;31
-251296;30;São Paulo;São Paulo;Pará;0;;1;28
-252290;32;São Paulo;São Paulo;São Paulo;0;;0;30
-252339;21;São Paulo;São Paulo;São Paulo;1;;1;19
-253184;31;São Paulo;São Paulo;Rio de Janeiro;0;1;1;27
-253313;32;São Paulo;São Paulo;São Paulo;0;;0;27
-253559;30;São Paulo;São Paulo;Amazonas;0;;0;28
-253877;36;São Paulo;São Paulo;Pará;;;;29
-255899;31;São Paulo;São Paulo;Bahia;0;;1;18
-257008;38;São Paulo;São Paulo;São Paulo;0;;0;36
-257027;31;Minas Gerais;Santa Luzia;Bahia;1;;1;29
-257364;21;São Paulo;São Paulo;Roraima;0;;1;19
-257711;32;São Paulo;São Paulo;Acre;0;;1;30
-257921;45;São Paulo;São Paulo;Paraná;0;;0;33
-257924;31;São Paulo;São Paulo;Bahia;0;;;19
-258068;25;São Paulo;São Paulo;Amazonas;0;1;1;21
-258069;27;São Paulo;são paulo;Pará;0;;0;24
-258298;29;São Paulo;São Paulo;Goiás;0;;0;27
-258376;31;São Paulo;São Paulo;Paraná;0;;0;30
-258536;29;São Paulo;São Paulo;Bahia;0;;0;27
-259836;29;São Paulo;São Paulo;Ceará;0;;0;27
-259868;25;São Paulo;São Paulo;Maranhão;0;;0;24
-260635;52;São Paulo;São Paulo;São Paulo;0;;0;39
-260684;21;São Paulo;São Paulo;Acre;0;;0;20
-261654;30;São Paulo;São Paulo;São Paulo;0;;0;23
-262659;38;São Paulo;São Paulo;Minas Gerais;1;;1;17
-265124;27;São Paulo;Americanópolis;Distrito Federal;1;;1;26
-265436;24;São Paulo;São Paulo;Rio Grande do Sul;;;0;23
-265770;41;São Paulo;São Paulo;Rio de Janeiro;0;;0;32
-267644;28;São Paulo;Sao Paulo;Minas Gerais;0;1;1;22
-267654;23;São Paulo;São Paulo;Amazonas;0;;0;22
-267930;28;São Paulo;São Paulo;Pará;1;;1;24
-268140;25;São Paulo;São Paulo;Maranhão;0;;0;24
-268977;34;São Paulo;São Paulo;Minas Gerais;0;;;29
+﻿id_crt;idade_atual;uf_residencia;mun_residencia;estado_de_nascimento;falha_atual;falha_previa;abandono_documentado;idade_diagnostico;raca/cor
+1788;67;São Paulo;São Paulo;Pernambuco;0;0;0;42;Parda
+3148;65;São Paulo;São Paulo;São Paulo;0;1;1;28;Parda
+15645;64;São Paulo;São Paulo;Bahia;0;0;0;31;Branca
+15871;65;São Paulo;São Paulo;São Paulo;0;1;1;24;Preta/Negra
+16618;48;São Paulo;;;0;1;1;27;Branca
+17306;57;São Paulo;São Paulo;Piauí;0;1;1;27;Branca
+17607;66;São Paulo;São Paulo;Amazonas;0;1;0;35;Preta/Negra
+19917;68;São Paulo;São Paulo;Piauí;0;1;0;38;Preta/Negra
+20663;54;São Paulo;São Paulo;Paraná;0;0;0;24;Parda
+22118;66;São Paulo;São Paulo;São Paulo;0;1;0;37;Preta/Negra
+22335;59;São Paulo;Santo André;São Paulo;0;1;0;31;Parda
+24590;75;São Paulo;São Paulo;Rio de Janeiro;0;1;0;46;Parda
+24914;60;São Paulo;Osasco;São Paulo;0;1;1;30;Parda
+25606;76;São Paulo;São Paulo;Minas Gerais;0;1;1;36;Branca
+27396;54;São Paulo;São Paulo;São Paulo;0;0;0;41;Branca
+28913;63;São Paulo;São Paulo;Maranhão;0;1;0;36;Preta/Negra
+29005;51;São Paulo;São Paulo;Ceará;1;0;1;39;Branca
+29093;50;São Paulo;São Paulo;Pará;0;1;1;23;Branca
+29629;73;São Paulo;São paulo;São Paulo;0;1;1;46;Parda
+29741;50;São Paulo;São Paulo;Maranhão;0;0;0;23;Parda
+30386;63;São Paulo;São Paulo;São Paulo;0;0;0;29;Branca
+30590;45;São Paulo;São Bernardo do Campo;São Paulo;0;0;0;19;Branca
+30930;69;São Paulo;São Paulo;São Paulo;0;;0;43;Parda
+32201;63;São Paulo;Sao Paulo;São Paulo;0;1;1;38;Branca
+32568;45;São Paulo;São Paulo;São Paulo;0;1;1;31;Branca
+33416;58;São Paulo;São Paulo;São Paulo;0;0;0;20;Parda
+33946;58;São Paulo;Sao Paulo;Ceará;0;1;1;32;Preta/Negra
+36259;53;São Paulo;São Paulo;Pará;0;0;0;36;Branca
+37310;52;São Paulo;São Paulo;Pernambuco;1;1;1;28;Parda
+37758;48;São Paulo;São Paulo;Bahia;0;0;0;24;Parda
+38791;52;São Paulo;São Paulo;São Paulo;1;0;0;24;Parda
+39055;60;São Paulo;;;0;0;0;43;Parda
+41884;46;São Paulo;São Paulo;Amazonas;0;1;1;26;Branca
+43233;53;Pernambuco;Recife;Pernambuco;0;1;1;29;Parda
+44029;46;São Paulo;São Paulo;Paraná;0;0;0;23;Branca
+44047;41;São Paulo;São Paulo;São Paulo;0;0;0;26;Parda
+44523;51;São Paulo;São Paulo;São Paulo;0;0;0;27;Branca
+46290;51;São Paulo;São Paulo;Pernambuco;0;0;1;29;Parda
+47423;65;São Paulo;Sao Paulo;Rio Grande do Sul;0;0;0;41;Parda
+51793;47;São Paulo;Cidade Nautica - Sao Vicente;Pernambuco;0;1;1;25;Branca
+53413;43;São Paulo;São Paulo;Minas Gerais;0;0;0;31;Branca
+54451;62;São Paulo;São Paulo;Minas Gerais;1;0;1;41;Parda
+56911;55;São Paulo;São Paulo;Pernambuco;0;0;;34;Parda
+57989;57;São Paulo;Mauá;São Paulo;0;0;1;57;Preta/Negra
+58370;41;São Paulo;São Paulo;São Paulo;0;0;0;21;Parda
+58836;36;São Paulo;São Paulo;São Paulo;0;1;1;15;Parda
+60014;57;São Paulo;São paulo;Rio de Janeiro;0;1;1;38;Branca
+60533;51;São Paulo;Diadema;São Paulo;0;0;0;31;Parda
+62940;47;São Paulo;São Paulo;São Paulo;0;0;1;23;Parda
+63050;58;São Paulo;São Paulo;Minas Gerais;0;0;0;31;Parda
+63381;61;São Paulo;São Paulo;Rio Grande do Sul;0;;0;20;Parda
+65894;49;São Paulo;Sao Paulo;São Paulo;0;0;;30;Branca
+66530;57;São Paulo;Maua;Rio Grande do Norte;0;1;1;38;Branca
+67139;52;São Paulo;São Paulo;São Paulo;0;0;0;34;Parda
+69537;46;São Paulo;São Paulo;São Paulo;;1;1;23;Preta/Negra
+72565;47;São Paulo;SÃO PAULO;São Paulo;0;0;0;30;Parda
+73424;36;São Paulo;São Paulo;Pará;0;0;0;18;Parda
+75220;62;São Paulo;Bauru;São Paulo;0;0;0;33;Parda
+75821;47;São Paulo;São Paulo;São Paulo;1;1;1;29;Preta/Negra
+76618;48;São Paulo;;;0;1;0;28;Preta/Negra
+76963;39;São Paulo;São Paulo;São Paulo;0;1;1;25;Branca
+77617;45;Pernambuco;Recife;Minas Gerais;0;1;1;22;Preta/Negra
+79190;43;São Paulo;São Paulo;São Paulo;0;0;0;29;Parda
+79250;44;São Paulo;São Paulo;São Paulo;0;0;0;23;Parda
+79292;53;São Paulo;São Paulo;Ceará;0;0;0;36;Parda
+79386;52;São Paulo;São Paulo;São Paulo;0;1;1;26;Preta/Negra
+79402;51;São Paulo;São Paulo;São Paulo;0;0;0;30;Parda
+79661;55;São Paulo;São Paulo;Bahia;0;0;0;39;Indigena
+80013;53;São Paulo;São Paulo;São Paulo;0;0;0;25;Branca
+80082;33;São Paulo;São Paulo;São Paulo;0;0;0;27;Branca
+81873;45;São Paulo;São Paulo;Ceará;0;0;0;22;Branca
+82501;47;São Paulo;São Paulo;Ceará;0;1;0;32;Preta/Negra
+82702;42;São Paulo;São Paulo;Amazonas;0;1;0;25;Parda
+83643;46;São Paulo;São Paulo;Pará;0;0;0;43;Parda
+83679;36;São Paulo;São Paulo;São Paulo;0;0;1;25;Branca
+83980;56;São Paulo;São Paulo;São Paulo;0;0;0;46;Indigena
+84509;43;São Paulo;São Paulo;São Paulo;1;1;1;26;Branca
+84829;47;São Paulo;São Paulo;São Paulo;0;0;0;32;Branca
+86055;44;São Paulo;São Paulo;Amazonas;0;0;0;29;Branca
+86236;36;São Paulo;São Paulo;São Paulo;0;0;1;30;Parda
+86688;38;São Paulo;São Paulo;Amazonas;0;1;1;23;Branca
+87390;43;São Paulo;São Paulo;São Paulo;0;1;0;23;Branca
+87497;43;São Paulo;são paulo;Pará;0;0;0;29;Parda
+87918;51;São Paulo;São Paulo;Paraná;0;0;0;40;Preta/Negra
+87919;49;São Paulo;São Paulo;Rio Grande do Norte;1;0;1;35;Branca
+88364;35;São Paulo;São Paulo;Amazonas;0;0;1;20;Branca
+88407;39;São Paulo;São Paulo;São Paulo;0;0;0;32;Parda
+89145;45;São Paulo;São Paulo;Ceará;0;0;1;27;Parda
+89547;37;São Paulo;São Paulo;São Paulo;0;0;0;32;Branca
+89643;42;São Paulo;;;0;0;;28;Branca
+89807;41;São Paulo;São Paulo;Rio de Janeiro;0;1;1;26;Branca
+89937;57;São Paulo;São Paulo;São Paulo;0;1;;21;Preta/Negra
+92548;35;São Paulo;São Paulo;Rondônia;0;0;0;22;Branca
+94457;42;São Paulo;São Paulo;São Paulo;0;0;0;35;Branca
+94458;39;São Paulo;Suzano;São Paulo;0;0;0;27;Branca
+94557;46;São Paulo;São Paulo;Bahia;0;0;1;27;Branca
+96742;48;São Paulo;são paulo;Ceará;0;0;0;27;Branca
+98276;37;São Paulo;São Paulo;Bahia;0;0;0;25;Preta/Negra
+99836;56;São Paulo;São Paulo;São Paulo;0;;;39;Branca
+103931;35;São Paulo;São Paulo;Piauí;0;0;0;21;Amarela
+104816;66;São Paulo;São Paulo;Espírito Santo;0;1;0;37;Parda
+105650;39;São Paulo;São Paulo;Ceará;0;0;1;24;Branca
+107487;38;São Paulo;Jaú;São Paulo;0;1;1;18;Branca
+107977;37;São Paulo;São Paulo;São Paulo;0;0;0;26;Branca
+108447;43;São Paulo;São Paulo;São Paulo;0;0;0;29;Branca
+109661;58;São Paulo;São Paulo;São Paulo;0;0;1;43;Branca
+110029;63;São Paulo;São Paulo;Bahia;0;0;1;30;Branca
+111561;37;São Paulo;São Paulo;Pernambuco;0;0;0;23;Preta/Negra
+112482;42;São Paulo;São Paulo;Tocantins;0;1;1;30;Branca
+113033;46;São Paulo;São Paulo;Ceará;0;0;1;36;Parda
+113257;39;São Paulo;São Paulo;Pernambuco;0;0;0;28;Branca
+113550;49;São Paulo;Maua;Ceará;0;1;;23;Parda
+114183;42;São Paulo;SÃO PAULO;São Paulo;0;0;1;29;Branca
+115594;47;São Paulo;São Paulo;Pará;0;0;1;20;Parda
+117561;35;São Paulo;São Paulo;São Paulo;0;0;0;26;Parda
+118764;53;São Paulo;São Paulo;Minas Gerais;0;0;0;19;Branca
+119840;47;São Paulo;São Paulo;Paraíba;0;1;1;35;Parda
+120232;36;São Paulo;São Paulo;Pará;0;1;1;24;Preta/Negra
+122849;46;São Paulo;São Paulo;São Paulo;1;0;0;23;Parda
+122922;54;São Paulo;São Paulo;São Paulo;1;1;1;40;Preta/Negra
+123398;51;São Paulo;São Paulo;Paraíba;;;0;30;Branca
+123844;37;São Paulo;São Paulo;Piauí;0;1;1;25;Parda
+124636;54;São Paulo;São Paulo;Piauí;0;0;0;48;Branca
+124809;57;São Paulo;São Paulo;Pará;;;;53;Parda
+126253;45;São Paulo;São Paulo;Pernambuco;0;0;1;34;Branca
+126398;34;NA;Londres;Pará;0;0;1;22;Parda
+126814;40;São Paulo;São Paulo;Rio de Janeiro;0;0;1;29;Branca
+127152;38;São Paulo;São Paulo;Pará;0;1;1;27;Parda
+128133;41;São Paulo;São Paulo;Amazonas;0;0;1;29;Branca
+129988;34;São Paulo;São Paulo;Pará;0;0;0;28;Parda
+130505;33;São Paulo;São Paulo;Amazonas;1;0;1;26;Parda
+131259;32;São Paulo;são paulo;Goiás;0;0;1;15;Parda
+131693;43;São Paulo;São Paulo;Amazonas;0;0;0;39;Parda
+132206;37;São Paulo;São Paulo;São Paulo;0;0;0;30;Parda
+133017;30;São Paulo;São Paulo;Amazonas;0;1;1;20;Preta/Negra
+133662;31;São Paulo;SÃO PAULO;Pará;0;0;1;20;Branca
+134248;39;São Paulo;São Paulo;Pará;0;1;1;39;Preta/Negra
+134320;44;São Paulo;São Paulo;São Paulo;0;0;0;32;Parda
+134577;41;São Paulo;SãoPaulo;São Paulo;0;1;0;30;Branca
+134708;56;São Paulo;Carapicuiba;Bahia;0;;;34;Branca
+135038;33;São Paulo;São Paulo;Maranhão;0;0;0;29;Branca
+135153;50;São Paulo;São Paulo;São Paulo;0;1;1;39;Parda
+135845;35;São Paulo;São Paulo;Ceará;0;0;;25;Parda
+136096;37;Bahia;São Paulo;São Paulo;0;0;0;26;Preta/Negra
+136775;37;São Paulo;São Paulo;Pará;0;1;1;26;Parda
+136907;47;São Paulo;Itapevi;São Paulo;0;0;0;36;Branca
+137774;52;São Paulo;São Paulo;Maranhão;0;1;1;42;Branca
+138697;33;São Paulo;São Caetano do Sul;São Paulo;0;0;1;23;Parda
+141065;46;São Paulo;São Paulo;Pernambuco;0;0;0;34;Preta/Negra
+143749;37;São Paulo;;;0;0;0;34;Parda
+144266;28;São Paulo;São Paulo;Alagoas;1;0;1;21;Parda
+147133;35;São Paulo;São Paulo;São Paulo;0;0;1;23;Branca
+148941;45;São Paulo;Santos;Alagoas;0;0;0;35;Preta/Negra
+149871;31;São Paulo;São Paulo;Ceará;0;1;1;27;Parda
+151969;38;São Paulo;São Paulo;Pará;0;1;1;32;Preta/Negra
+154901;31;São Paulo;São Paulo;Amapá;1;1;1;21;Parda
+155054;37;São Paulo;;;0;0;0;27;Parda
+156008;28;São Paulo;São Paulo;São Paulo;0;0;;20;Branca
+157985;34;São Paulo;São Paulo;Amazonas;0;1;1;24;Branca
+160028;36;São Paulo;São Paulo;Mato Grosso;0;0;0;27;Preta/Negra
+161197;36;São Paulo;São Paulo;Pará;0;0;1;24;Branca
+161926;38;São Paulo;São Paulo;Rio Grande do Sul;0;1;0;19;Branca
+162849;37;São Paulo;são paulo;Maranhão;0;0;0;20;Preta/Negra
+163465;42;São Paulo;São Paulo;Paraná;0;0;0;26;Parda
+164089;40;São Paulo;São Paulo;Ceará;1;1;1;21;Branca
+164318;29;São Paulo;São Paulo;Pará;1;1;1;20;Parda
+164329;33;São Paulo;são paulo;Amazonas;0;0;;23;Branca
+168297;44;São Paulo;São Paulo;Pará;0;1;1;29;Branca
+172940;59;São Paulo;São Paulo;Bahia;0;;;32;Preta/Negra
+173062;34;São Paulo;São Paulo;Acre;0;0;0;28;Indigena
+174716;29;São Paulo;Santo Andre;Amazonas;1;1;0;21;Branca
+175455;28;São Paulo;São Paulo;Pará;0;0;1;19;Branca
+175694;41;São Paulo;São Paulo;Pará;0;0;0;33;Branca
+180298;45;São Paulo;São Paulo;Amazonas;0;0;0;40;Branca
+182179;33;São Paulo;São Paulo;São Paulo;0;1;1;25;Parda
+182802;28;Minas Gerais;Vespasiano;Piauí;0;1;1;20;Branca
+183349;28;São Paulo;São Paulo;São Paulo;0;0;1;20;Branca
+184290;31;Rio Grande do Sul;Porto Alegre;Pará;0;1;1;23;Parda
+185095;43;São Paulo;São Paulo;Amazonas;0;0;1;35;Parda
+186520;32;São Paulo;são paulo;Amazonas;0;0;1;25;Parda
+188517;33;São Paulo;;;0;0;0;24;Branca
+189520;27;São Paulo;São Paulo;São Paulo;0;0;0;20;Parda
+191041;27;São Paulo;São Paulo;Sergipe;0;0;0;25;Parda
+192184;25;São Paulo;São Paulo;Sergipe;0;0;1;18;Branca
+192818;29;São Paulo;São Paulo;Alagoas;0;0;0;22;Parda
+195046;33;São Paulo;São Paulo;São Paulo;0;1;1;20;Preta/Negra
+196330;44;São Paulo;São Paulo;São Paulo;0;0;0;37;Parda
+196454;31;São Paulo;São Paulo ;Pernambuco;0;0;0;26;Parda
+196531;36;São Paulo;São Paulo;Maranhão;0;1;1;30;Parda
+196630;32;São Paulo;São Paulo;Pará;0;0;0;32;Parda
+197473;26;São Paulo;São Paulo;Amazonas;0;1;1;19;Parda
+197528;37;São Paulo;são paulo;São Paulo;0;0;0;33;Indigena
+197803;31;São Paulo;São Paulo;São Paulo;0;1;1;22;Preta/Negra
+197842;29;São Paulo;São Paulo;Ceará;0;0;0;22;Branca
+198000;55;São Paulo;Sao Paulo;Pernambuco;0;0;0;48;Branca
+199059;28;São Paulo;São Paulo;Maranhão;0;0;1;17;Branca
+199286;43;São Paulo;São Paulo;Amazonas;1;1;1;35;Branca
+199329;25;São Paulo;São Paulo;Amazonas;0;0;1;17;Parda
+199746;41;São Paulo;São Paulo;Amapá;0;1;0;34;Parda
+199758;56;São Paulo;Magda;São Paulo;0;1;1;56;Parda
+199790;48;São Paulo;São Paulo;São Paulo;;;0;41;Branca
+200459;32;São Paulo;São Paulo;Pará;0;1;1;21;Indigena
+201883;42;São Paulo;São Paulo;Pernambuco;0;;0;32;Preta/Negra
+202902;27;São Paulo;São Paulo;Piauí;0;;0;22;Branca
+203265;49;São Paulo;São Paulo;São Paulo;0;;0;43;Parda
+204748;41;São Paulo;São Paulo;Minas Gerais;0;1;1;24;Amarela
+205286;30;São Paulo;São Caetano do Sul;Pará;0;;1;20;Branca
+205787;30;São Paulo;São Paulo;São Paulo;0;;0;23;Parda
+208851;37;São Paulo;São Paulo;Rio de Janeiro;0;;0;32;Parda
+209084;36;São Paulo;São Paulo;Maranhão;0;1;1;32;Parda
+209094;37;São Paulo;São Paulo;Rio de Janeiro;1;1;1;22;Parda
+209861;48;São Paulo;São Paulo;São Paulo;0;1;1;19;Parda
+210284;35;São Paulo;Osasco;Ceará;0;;0;29;Parda
+210892;26;São Paulo;São Paulo;Amazonas;0;1;1;18;Parda
+212362;51;São Paulo;São Paulo;São Paulo;0;;0;40;Parda
+212723;32;São Paulo;São Paulo;Maranhão;0;;0;20;Parda
+213169;26;São Paulo;São Paulo;Minas Gerais;1;1;0;21;Parda
+216172;34;São Paulo;São Paulo;Amazonas;0;;0;26;Parda
+217217;42;São Paulo;São Paulo;São Paulo;0;;0;31;Branca
+217291;31;São Paulo;São Paulo;Minas Gerais;0;;0;26;Parda
+218545;39;São Paulo;São Paulo;Pernambuco;0;;1;33;Parda
+219512;36;São Paulo;São Paulo;Ceará;1;1;1;31;Branca
+219930;42;São Paulo;São Paulo;Minas Gerais;0;;0;33;Parda
+220274;31;São Paulo;São Paulo;Bahia;1;1;1;22;Parda
+220482;29;São Paulo;São Paulo;Rio de Janeiro;0;;0;22;Parda
+221521;29;São Paulo;São Paulo;Rio de Janeiro;0;;1;19;Preta/Negra
+221610;53;São Paulo;São Paulo;São Paulo;1;1;1;28;Preta/Negra
+221766;35;São Paulo;São Paulo;São Paulo;0;1;0;30;Branca
+222520;29;São Paulo;São Paulo;São Paulo;0;;1;24;Parda
+222584;27;São Paulo;São Paulo;São Paulo;1;1;0;20;Parda
+222690;29;São Paulo;São Paulo;Pará;0;;0;24;Parda
+223640;57;São Paulo;São Paulo;Bahia;0;;1;21;Branca
+224842;40;São Paulo;São Paulo;Amazonas;0;;0;25;Branca
+224972;40;São Paulo;São Paulo;Pará;1;1;1;35;Preta/Negra
+227095;49;São Paulo;SÃO PAULO;Amazonas;0;;0;36;Amarela
+229727;37;São Paulo;São Paulo;São Paulo;0;;;32;Parda
+231000;30;São Paulo;São Paulo;Rio de Janeiro;0;;0;23;Parda
+231289;42;São Paulo;SÃO PAULO;Bahia;0;;;31;Amarela
+231855;38;São Paulo;São Paulo;Ceará;0;;0;32;Branca
+236363;25;São Paulo;São Paulo;Bahia;0;1;1;21;Parda
+237203;31;São Paulo;São Paulo;Maranhão;1;1;1;24;Branca
+238196;24;São Paulo;São Paulo;Amazonas;0;;1;21;Parda
+238967;40;São Paulo;São Paulo;Pará;0;;1;30;Branca
+239291;48;São Paulo;São Paulo;Amazonas;1;1;1;24;Parda
+239616;51;São Paulo;São Paulo;São Paulo;;;0;24;Preta/Negra
+240002;35;São Paulo;são paulo;Minas Gerais;0;1;1;26;Parda
+240253;30;São Paulo;São Paulo;Rio Grande do Norte;1;;1;27;Branca
+241267;36;São Paulo;São Paulo;Minas Gerais;0;1;1;25;Branca
+242227;48;São Paulo;São Paulo;Ceará;0;1;0;41;Branca
+242390;31;São Paulo;São Paulo;Amazonas;0;;1;23;Preta/Negra
+243137;24;São Paulo;São Paulo;Amazonas;0;1;1;21;Branca
+244544;29;São Paulo;São Paulo;Rio Grande do Norte;0;1;;20;Branca
+245205;27;São Paulo;São Paulo;Pará;1;1;1;19;Branca
+246340;20;São Paulo;São Paulo;Pará;1;;1;17;Parda
+246606;29;São Paulo;São Paulo;Paraíba;0;;0;27;Parda
+247050;33;São Paulo;São Paulo;Ceará;0;;0;18;Branca
+247195;32;São Paulo;Sao Paulo;Amazonas;0;;0;30;Branca
+247201;30;São Paulo;São Paulo;Acre;0;;0;26;Preta/Negra
+247286;37;São Paulo;franco da rocha;Pará;0;;0;34;Parda
+247694;36;São Paulo;São Paulo;Amazonas;0;;0;22;Amarela
+248754;32;São Paulo;São Paulo;São Paulo;1;;1;29;Parda
+249242;41;São Paulo;São Paulo;Pernambuco;0;;0;38;Branca
+249445;47;São Paulo;São Paulo;Alagoas;0;;0;45;Branca
+250417;26;São Paulo;São Paulo;Ceará;1;;1;22;Branca
+250939;30;São Paulo;Carapicuiba;Piauí;1;1;1;28;Branca
+251260;34;São Paulo;São Paulo;São Paulo;0;;0;29;Parda
+251295;34;São Paulo;São Paulo;São Paulo;0;;0;31;Preta/Negra
+251296;30;São Paulo;São Paulo;Pará;0;;1;28;Parda
+252290;32;São Paulo;São Paulo;São Paulo;0;;0;30;Parda
+252339;21;São Paulo;São Paulo;São Paulo;1;;1;19;Branca
+253184;31;São Paulo;São Paulo;Rio de Janeiro;0;1;1;27;Parda
+253313;32;São Paulo;São Paulo;São Paulo;0;;0;27;Parda
+253559;30;São Paulo;São Paulo;Amazonas;0;;0;28;Parda
+253877;36;São Paulo;São Paulo;Pará;;;;29;Branca
+255899;31;São Paulo;São Paulo;Bahia;0;;1;18;Parda
+257008;38;São Paulo;São Paulo;São Paulo;0;;0;36;Branca
+257027;31;Minas Gerais;Santa Luzia;Bahia;1;;1;29;Parda
+257364;21;São Paulo;São Paulo;Roraima;0;;1;19;Branca
+257711;32;São Paulo;São Paulo;Acre;0;;1;30;Branca
+257921;45;São Paulo;São Paulo;Paraná;0;;0;33;Parda
+257924;31;São Paulo;São Paulo;Bahia;0;;;19;Branca
+258068;25;São Paulo;São Paulo;Amazonas;0;1;1;21;Branca
+258069;27;São Paulo;são paulo;Pará;0;;0;24;Branca
+258298;29;São Paulo;São Paulo;Goiás;0;;0;27;Parda
+258376;31;São Paulo;São Paulo;Paraná;0;;0;30;Parda
+258536;29;São Paulo;São Paulo;Bahia;0;;0;27;Parda
+259836;29;São Paulo;São Paulo;Ceará;0;;0;27;Branca
+259868;25;São Paulo;São Paulo;Maranhão;0;;0;24;Branca
+260635;52;São Paulo;São Paulo;São Paulo;0;;0;39;Parda
+260684;21;São Paulo;São Paulo;Acre;0;;0;20;Branca
+261654;30;São Paulo;São Paulo;São Paulo;0;;0;23;Branca
+262659;38;São Paulo;São Paulo;Minas Gerais;1;;1;17;Parda
+265124;27;São Paulo;Americanópolis;Distrito Federal;1;;1;26;Branca
+265436;24;São Paulo;São Paulo;Rio Grande do Sul;;;0;23;Branca
+265770;41;São Paulo;São Paulo;Rio de Janeiro;0;;0;32;Indigena
+267644;28;São Paulo;Sao Paulo;Minas Gerais;0;1;1;22;Branca
+267654;23;São Paulo;São Paulo;Amazonas;0;;0;22;Branca
+267930;28;São Paulo;São Paulo;Pará;1;;1;24;Branca
+268140;25;São Paulo;São Paulo;Maranhão;0;;0;24;Preta/Negra
+268977;34;São Paulo;São Paulo;Minas Gerais;0;;;29;Parda
