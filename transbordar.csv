@@ -1,301 +1,301 @@
-﻿id_crt;idade_atual;uf_residencia;mun_residencia;estado_de_nascimento;falha_atual;falha_previa;abandono_documentado;idade_diagnostico;raca/cor;escolaridade;nadir_cd4;cep;uf_diagnostico;silicone_industrial;data_diagnostico
-1788;67;São Paulo;São Paulo;Pernambuco;0;0;0;42;Parda;Ensino Superior Completo;275;1526000;São Paulo;0;15/07/2000
-3148;65;São Paulo;São Paulo;São Paulo;0;1;1;28;Parda;Ensino Fundamental Incompleto;254;1209010;São Paulo;0;08/02/1988
-15645;64;São Paulo;São Paulo;Bahia;0;0;0;31;Branca;Ensino Fundamental Incompleto;82;3295100;São Paulo;0;25/02/1992
-15871;65;São Paulo;São Paulo;São Paulo;0;1;1;24;Preta/Negra;Ensino Fundamental Incompleto;6;1201001;São Paulo;0;15/07/1984
-16618;48;São Paulo;;;0;1;1;27;Branca;Ensino Fundamental Completo;105;13331633;São Paulo;0;15/07/2004
-17306;57;São Paulo;São Paulo;Piauí;0;1;1;27;Branca;Ensino Fundamental Completo;195;1512010;São Paulo;0;24/01/1995
-17607;66;São Paulo;São Paulo;Amazonas;0;1;0;35;Preta/Negra;Ensino Superior Completo;47;1040000;Amazonas;0;14/12/1994
-19917;68;São Paulo;São Paulo;Piauí;0;1;0;38;Preta/Negra;Ensino Fundamental Incompleto;47;1036100;São Paulo;0;20/10/1995
-20663;54;São Paulo;São Paulo;Paraná;0;0;0;24;Parda;Ensino Médio Completo;189;1226000;Paraná;1;15/07/1995
-22118;66;São Paulo;São Paulo;São Paulo;0;1;0;37;Preta/Negra;Ensino Médio Incompleto;273;1047000;São Paulo;0;15/07/1996
-22335;59;São Paulo;Santo André;São Paulo;0;1;0;31;Parda;Ensino Fundamental Incompleto;15;9041140;São Paulo;1;16/12/1996
-24590;75;São Paulo;São Paulo;Rio de Janeiro;0;1;0;46;Parda;Ensino Fundamental Incompleto;184;1221040;São Paulo;0;27/01/1997
-24914;60;São Paulo;Osasco;São Paulo;0;1;1;30;Parda;Ensino Médio Completo;1;6026000;São Paulo;1;15/05/1995
-25606;76;São Paulo;São Paulo;Minas Gerais;0;1;1;36;Branca;Sem escolaridade;105;1319000;;1;15/07/1985
-27396;54;São Paulo;São Paulo;São Paulo;0;0;0;41;Branca;Ensino Superior Completo;454;1306010;São Paulo;1;03/05/2012
-28913;63;São Paulo;São Paulo;Maranhão;0;1;0;36;Preta/Negra;Ensino Médio Completo;214;4411090;São Paulo;1;15/07/1998
-29005;51;São Paulo;São Paulo;Ceará;1;0;1;39;Branca;Ensino Médio Incompleto;622;3102070;São Paulo;1;18/10/2012
-29093;50;São Paulo;São Paulo;Pará;0;1;1;23;Branca;Ensino Médio Incompleto;24;5740300;São Paulo;1;15/03/1998
-29629;73;São Paulo;São paulo;São Paulo;0;1;1;46;Parda;Ensino Médio Completo;156;1225030;São Paulo;0;15/03/1999
-29741;50;São Paulo;São Paulo;Maranhão;0;0;0;23;Parda;Ensino Fundamental Completo;289;1212002;São Paulo;0;26/02/1999
-30386;63;São Paulo;São Paulo;São Paulo;0;0;0;29;Branca;Ensino Fundamental Completo;125;4514041;São Paulo;0;15/07/1991
-30590;45;São Paulo;São Bernardo do Campo;São Paulo;0;0;0;19;Branca;Ensino Médio Completo;109;9894060;São Paulo;1;15/07/1999
-30930;69;São Paulo;São Paulo;São Paulo;0;;0;43;Parda;Ensino Superior Incompleto;47;1319070;São Paulo;1;15/06/1999
-32201;63;São Paulo;Sao Paulo;São Paulo;0;1;1;38;Branca;Ensino Médio Completo;210;1222001;São Paulo;0;15/07/1999
-32568;45;São Paulo;São Paulo;São Paulo;0;1;1;31;Branca;Ensino Superior Incompleto;621;4658241;São Paulo;0;15/07/2010
-33416;58;São Paulo;São Paulo;São Paulo;0;0;0;20;Parda;Ensino Fundamental Incompleto;553;8330260;São Paulo;0;15/07/1987
-33946;58;São Paulo;Sao Paulo;Ceará;0;1;1;32;Preta/Negra;Ensino Fundamental Incompleto;58;5069030;;1;15/07/1999
-36259;53;São Paulo;São Paulo;Pará;0;0;0;36;Branca;Ensino Médio Completo;960;1303010;;1;15/07/2008
-37310;52;São Paulo;São Paulo;Pernambuco;1;1;1;28;Parda;Ensino Médio Completo;94;4377200;São Paulo;1;28/08/2001
-37758;48;São Paulo;São Paulo;Bahia;0;0;0;24;Parda;Ensino Fundamental Incompleto;285;2227090;São Paulo;1;16/01/2001
-38791;52;São Paulo;São Paulo;São Paulo;1;0;0;24;Parda;Ensino Médio Incompleto;274;3650020;;1;15/07/1997
-39055;60;São Paulo;;;0;0;0;43;Parda;Ensino Superior Completo;112;1326020;São Paulo;0;06/08/2009
-41884;46;São Paulo;São Paulo;Amazonas;0;1;1;26;Branca;Ensino Médio Incompleto;282;1221010;;1;15/07/2005
-43233;53;Pernambuco;Recife;Pernambuco;0;1;1;29;Parda;Ensino Fundamental Completo;9;1107000;São Paulo;1;27/07/2001
-44029;46;São Paulo;São Paulo;Paraná;0;0;0;23;Branca;Ensino Médio Incompleto;133;3964020;São Paulo;1;18/01/2002
-44047;41;São Paulo;São Paulo;São Paulo;0;0;0;26;Parda;Ensino Médio Incompleto;553;2377130;São Paulo;1;15/07/2010
-44523;51;São Paulo;São Paulo;São Paulo;0;0;0;27;Branca;Ensino Médio Completo;1006;8420050;São Paulo;0;15/12/2001
-46290;51;São Paulo;São Paulo;Pernambuco;0;0;1;29;Parda;Ensino Médio Completo;129;4324170;São Paulo;1;12/02/2002
-47423;65;São Paulo;Sao Paulo;Rio Grande do Sul;0;0;0;41;Parda;Ensino Superior Completo;219;1150011;São Paulo;0;12/01/2001
-51793;47;São Paulo;Cidade Nautica - Sao Vicente;Pernambuco;0;1;1;25;Branca;Ensino Superior Completo;82;11350300;São Paulo;0;09/08/2003
-53413;43;São Paulo;São Paulo;Minas Gerais;0;0;0;31;Branca;Ensino Médio Incompleto;154;5549180;São Paulo;0;25/07/2013
-54451;62;São Paulo;São Paulo;Minas Gerais;1;0;1;41;Parda;Ensino Fundamental Completo;40;5544000;São Paulo;0;15/07/2004
-56911;55;São Paulo;São Paulo;Pernambuco;0;0;;34;Parda;Sem escolaridade;271;4856060;São Paulo;1;11/09/2004
-57989;57;São Paulo;Mauá;São Paulo;0;0;1;57;Preta/Negra;Ensino Fundamental Completo;380;9371317;;1;13/08/2025
-58370;41;São Paulo;São Paulo;São Paulo;0;0;0;21;Parda;Ensino Fundamental Incompleto;331;5634010;São Paulo;0;15/07/2005
-58836;36;São Paulo;São Paulo;São Paulo;0;1;1;15;Parda;Ensino Fundamental Incompleto;36;5223050;São Paulo;1;15/06/2004
-60014;57;São Paulo;São paulo;Rio de Janeiro;0;1;1;38;Branca;Ensino Fundamental Completo;53;1301000;São Paulo;1;11/11/2005
-60533;51;São Paulo;Diadema;São Paulo;0;0;0;31;Parda;Ensino Médio Completo;249;9972240;São Paulo;0;16/01/2006
-62940;47;São Paulo;São Paulo;São Paulo;0;0;1;23;Parda;Ensino Médio Incompleto;207;1314001;São Paulo;0;15/07/2001
-63050;58;São Paulo;São Paulo;Minas Gerais;0;0;0;31;Parda;Ensino Médio Completo;15;1319070;;1;15/07/1999
-63381;61;São Paulo;São Paulo;Rio Grande do Sul;0;;0;20;Parda;Ensino Fundamental Incompleto;572;4011033;Rio Grande do Sul;0;15/07/1984
-65894;49;São Paulo;Sao Paulo;São Paulo;0;0;;30;Branca;Ensino Médio Completo;204;5717280;São Paulo;0;15/06/2006
-66530;57;São Paulo;Maua;Rio Grande do Norte;0;1;1;38;Branca;Ensino Fundamental Incompleto;349;9321590;São Paulo;1;25/10/2005
-67139;52;São Paulo;São Paulo;São Paulo;0;0;0;34;Parda;Ensino Fundamental Incompleto;778;4283040;São Paulo;0;04/12/2007
-69537;46;São Paulo;São Paulo;São Paulo;;1;1;23;Preta/Negra;Ensino Fundamental Incompleto;257;1107000;São Paulo;1;15/07/2002
-72565;47;São Paulo;SÃO PAULO;São Paulo;0;0;0;30;Parda;Ensino Médio Completo;163;1214000;São Paulo;0;19/05/2008
-73424;36;São Paulo;São Paulo;Pará;0;0;0;18;Parda;Ensino Fundamental Completo;584;4163210;Pará;1;14/08/2007
-75220;62;São Paulo;Bauru;São Paulo;0;0;0;33;Parda;Ensino Médio Completo;313;4139050;São Paulo;1;15/07/1996
-75821;47;São Paulo;São Paulo;São Paulo;1;1;1;29;Preta/Negra;Ensino Superior Incompleto;51;8122180;São Paulo;0;15/07/2008
-76618;48;São Paulo;;;0;1;0;28;Preta/Negra;Ensino Fundamental Completo;53;13331633;São Paulo;0;15/07/2005
-76963;39;São Paulo;São Paulo;São Paulo;0;1;1;25;Branca;Ensino Médio Completo;687;4305020;São Paulo;1;15/03/2011
-77617;45;Pernambuco;Recife;Minas Gerais;0;1;1;22;Preta/Negra;Ensino Médio Completo;217;52090841;Minas Gerais;1;15/07/2002
-79190;43;São Paulo;São Paulo;São Paulo;0;0;0;29;Parda;Ensino Fundamental Incompleto;1227;3257150;São Paulo;0;15/07/2011
-79250;44;São Paulo;São Paulo;São Paulo;0;0;0;23;Parda;Ensino Médio Completo;329;2326180;São Paulo;1;13/01/2004
-79292;53;São Paulo;São Paulo;Ceará;0;0;0;36;Parda;Ensino Fundamental Incompleto;351;8220210;São Paulo;1;30/06/2009
-79386;52;São Paulo;São Paulo;São Paulo;0;1;1;26;Preta/Negra;Ensino Médio Completo;336;4858400;São Paulo;1;15/07/1999
-79402;51;São Paulo;São Paulo;São Paulo;0;0;0;30;Parda;Ensino Médio Completo;316;36480220;São Paulo;0;15/07/2004
-79661;55;São Paulo;São Paulo;Bahia;0;0;0;39;Indigena;Ensino Fundamental Completo;355;1154020;São Paulo;1;15/11/2009
-80013;53;São Paulo;São Paulo;São Paulo;0;0;0;25;Branca;Ensino Superior Completo;800;4661100;São Paulo;0;15/07/1997
-80082;33;São Paulo;São Paulo;São Paulo;0;0;0;27;Branca;Ensino Médio Incompleto;417;4130100;São Paulo;0;19/12/2019
-81873;45;São Paulo;São Paulo;Ceará;0;0;0;22;Branca;Ensino Médio Completo;12;3694080;São Paulo;1;15/07/2002
-82501;47;São Paulo;São Paulo;Ceará;0;1;0;32;Preta/Negra;Ensino Superior Completo;19;1316030;São Paulo;1;01/05/2010
-82702;42;São Paulo;São Paulo;Amazonas;0;1;0;25;Parda;Ensino Fundamental Completo;236;1304001;São Paulo;1;15/07/2009
-83643;46;São Paulo;São Paulo;Pará;0;0;0;43;Parda;Ensino Fundamental Incompleto;247;2032020;São Paulo;0;15/07/2022
-83679;36;São Paulo;São Paulo;São Paulo;0;0;1;25;Branca;Ensino Médio Completo;374;4026000;São Paulo;1;03/12/2014
-83980;56;São Paulo;São Paulo;São Paulo;0;0;0;46;Indigena;Ensino Médio Completo;296;1003000;São Paulo;1;23/12/2015
-84509;43;São Paulo;São Paulo;São Paulo;1;1;1;26;Branca;Ensino Médio Incompleto;199;8151590;São Paulo;0;31/10/2008
-84829;47;São Paulo;São Paulo;São Paulo;0;0;0;32;Branca;Ensino Médio Completo;336;556800;São Paulo;0;15/05/2010
-86055;44;São Paulo;São Paulo;Amazonas;0;0;0;29;Branca;Ensino Médio Completo;136;3544000;São Paulo;1;25/08/2010
-86236;36;São Paulo;São Paulo;São Paulo;0;0;1;30;Parda;Ensino Superior Incompleto;1058;4360001;;0;15/07/2019
-86688;38;São Paulo;São Paulo;Amazonas;0;1;1;23;Branca;Ensino Médio Completo;169;1314000;São Paulo;1;09/08/2010
-87390;43;São Paulo;São Paulo;São Paulo;0;1;0;23;Branca;Ensino Médio Completo;32;6843151;São Paulo;0;06/10/2005
-87497;43;São Paulo;são paulo;Pará;0;0;0;29;Parda;Ensino Fundamental Completo;456;4405000;São Paulo;1;16/11/2010
-87918;51;São Paulo;São Paulo;Paraná;0;0;0;40;Preta/Negra;Ensino Médio Completo;381;1221001;São Paulo;0;05/12/2014
-87919;49;São Paulo;São Paulo;Rio Grande do Norte;1;0;1;35;Branca;Ensino Superior Completo;441;2031010;São Paulo;1;23/11/2010
-88364;35;São Paulo;São Paulo;Amazonas;0;0;1;20;Branca;Ensino Fundamental Incompleto;180;1425001;São Paulo;1;12/06/2010
-88407;39;São Paulo;São Paulo;São Paulo;0;0;0;32;Parda;Ensino Médio Completo;801;4269001;São Paulo;0;05/11/2018
-89145;45;São Paulo;São Paulo;Ceará;0;0;1;27;Parda;Ensino Médio Completo;55;1109000;Ceará;1;15/07/2007
-89547;37;São Paulo;São Paulo;São Paulo;0;0;0;32;Branca;Ensino Fundamental Incompleto;732;3657070;São Paulo;1;15/03/2020
-89643;42;São Paulo;;;0;0;;28;Branca;Ensino Médio Completo;205;3180190;;1;15/12/2010
-89807;41;São Paulo;São Paulo;Rio de Janeiro;0;1;1;26;Branca;Ensino Médio Completo;234;3164140;São Paulo;0;15/07/2010
-89937;57;São Paulo;São Paulo;São Paulo;0;1;;21;Preta/Negra;Ensino Fundamental Completo;313;1312000;;1;15/07/1989
-92548;35;São Paulo;São Paulo;Rondônia;0;0;0;22;Branca;Ensino Superior Incompleto;318;1046010;São Paulo;0;22/10/2012
-94457;42;São Paulo;São Paulo;São Paulo;0;0;0;35;Branca;Ensino Médio Completo;473;2235010;São Paulo;0;28/08/2018
-94458;39;São Paulo;Suzano;São Paulo;0;0;0;27;Branca;Ensino Médio Completo;882;1548010;São Paulo;0;15/11/2012
-94557;46;São Paulo;São Paulo;Bahia;0;0;1;27;Branca;Ensino Superior Incompleto;23;4231020;;1;15/07/2006
-96742;48;São Paulo;são paulo;Ceará;0;0;0;27;Branca;Ensino Fundamental Incompleto;742;1319000;São Paulo;1;30/12/2004
-98276;37;São Paulo;São Paulo;Bahia;0;0;0;25;Preta/Negra;Ensino Superior Incompleto;66;4026090;São Paulo;0;15/07/2013
-99836;56;São Paulo;São Paulo;São Paulo;0;;;39;Branca;Ensino Fundamental Incompleto;605;1319070;São Paulo;1;15/07/2008
-103931;35;São Paulo;São Paulo;Piauí;0;0;0;21;Amarela;Ensino Superior Completo;373;1508000;São Paulo;1;15/07/2011
-104816;66;São Paulo;São Paulo;Espírito Santo;0;1;0;37;Parda;Ensino Médio Completo;585;4248060;;0;15/07/1996
-105650;39;São Paulo;São Paulo;Ceará;0;0;1;24;Branca;Ensino Fundamental Completo;303;4401090;São Paulo;1;23/11/2010
-107487;38;São Paulo;Jaú;São Paulo;0;1;1;18;Branca;Ensino Superior Completo;193;17204110;São Paulo;0;21/02/2006
-107977;37;São Paulo;São Paulo;São Paulo;0;0;0;26;Branca;Ensino Fundamental Completo;545;6654220;São Paulo;0;19/11/2013
-108447;43;São Paulo;São Paulo;São Paulo;0;0;0;29;Branca;Ensino Médio Completo;48;1319070;São Paulo;0;03/07/2012
-109661;58;São Paulo;São Paulo;São Paulo;0;0;1;43;Branca;Ensino Superior Completo;45;4340040;São Paulo;1;15/07/2010
-110029;63;São Paulo;São Paulo;Bahia;0;0;1;30;Branca;Ensino Superior Completo;346;1531000;São Paulo;1;15/07/1992
-111561;37;São Paulo;São Paulo;Pernambuco;0;0;0;23;Preta/Negra;Ensino Médio Completo;526;1306030;São Paulo;0;05/03/2012
-112482;42;São Paulo;São Paulo;Tocantins;0;1;1;30;Branca;Ensino Fundamental Incompleto;216;1524000;São Paulo;1;19/02/2013
-113033;46;São Paulo;São Paulo;Ceará;0;0;1;36;Parda;Ensino Fundamental Completo;346;1315000;São Paulo;1;12/09/2015
-113257;39;São Paulo;São Paulo;Pernambuco;0;0;0;28;Branca;Ensino Médio Completo;340;1315000;São Paulo;1;22/08/2014
-113550;49;São Paulo;Maua;Ceará;0;1;;23;Parda;Ensino Superior Completo;28;9340710;São Paulo;0;15/07/1999
-114183;42;São Paulo;SÃO PAULO;São Paulo;0;0;1;29;Branca;Ensino Superior Incompleto;996;4416165;São Paulo;1;15/07/2012
-115594;47;São Paulo;São Paulo;Pará;0;0;1;20;Parda;Ensino Fundamental Incompleto;649;2036021;Pará;0;15/07/1998
-117561;35;São Paulo;São Paulo;São Paulo;0;0;0;26;Parda;Ensino Superior Completo;332;3379080;São Paulo;0;15/07/2016
-118764;53;São Paulo;São Paulo;Minas Gerais;0;0;0;19;Branca;Ensino Fundamental Completo;200;1221000;São Paulo;1;15/07/1991
-119840;47;São Paulo;São Paulo;Paraíba;0;1;1;35;Parda;Ensino Médio Completo;179;1303901;São Paulo;1;15/07/2013
-120232;36;São Paulo;São Paulo;Pará;0;1;1;24;Preta/Negra;Ensino Médio Completo;367;4057000;São Paulo;0;08/12/2013
-122849;46;São Paulo;São Paulo;São Paulo;1;0;0;23;Parda;Ensino Fundamental Incompleto;426;1221001;São Paulo;0;15/07/2002
-122922;54;São Paulo;São Paulo;São Paulo;1;1;1;40;Preta/Negra;Ensino Fundamental Completo;1149;3968010;São Paulo;0;15/07/2011
-123398;51;São Paulo;São Paulo;Paraíba;;;0;30;Branca;Ensino Médio Completo;552;5165180;São Paulo;0;15/07/2004
-123844;37;São Paulo;São Paulo;Piauí;0;1;1;25;Parda;Ensino Médio Incompleto;716;8032460;São Paulo;0;16/12/2013
-124636;54;São Paulo;São Paulo;Piauí;0;0;0;48;Branca;Ensino Médio Completo;530;1036100;São Paulo;1;12/03/2019
-124809;57;São Paulo;São Paulo;Pará;;;;53;Parda;Ensino Fundamental Completo;738;4163210;Pará;1;14/12/2020
-126253;45;São Paulo;São Paulo;Pernambuco;0;0;1;34;Branca;;510;1225020;São Paulo;1;22/10/2013
-126398;34;NA;Londres;Pará;0;0;1;22;Parda;Ensino Médio Completo;789;1312000;;1;10/06/2013
-126814;40;São Paulo;São Paulo;Rio de Janeiro;0;0;1;29;Branca;Ensino Médio Completo;496;1214000;São Paulo;1;27/05/2014
-127152;38;São Paulo;São Paulo;Pará;0;1;1;27;Parda;Ensino Fundamental Incompleto;364;2543010;São Paulo;1;11/08/2013
-128133;41;São Paulo;São Paulo;Amazonas;0;0;1;29;Branca;Ensino Fundamental Completo;425;1429020;São Paulo;0;12/09/2013
-129988;34;São Paulo;São Paulo;Pará;0;0;0;28;Parda;Ensino Superior Incompleto;246;1303001;São Paulo;0;01/04/2019
-130505;33;São Paulo;São Paulo;Amazonas;1;0;1;26;Parda;Ensino Médio Completo;357;4571090;Paraná;1;15/07/2018
-131259;32;São Paulo;são paulo;Goiás;0;0;1;15;Parda;Ensino Fundamental Completo;559;4632020;São Paulo;1;15/07/2008
-131693;43;São Paulo;São Paulo;Amazonas;0;0;0;39;Parda;Ensino Médio Incompleto;402;1207001;São Paulo;1;06/09/2021
-132206;37;São Paulo;São Paulo;São Paulo;0;0;0;30;Parda;Ensino Fundamental Completo;966;1316050;Rio Grande do Norte;0;15/07/2018
-133017;30;São Paulo;São Paulo;Amazonas;0;1;1;20;Preta/Negra;Ensino Fundamental Incompleto;153;2464000;São Paulo;0;16/02/2016
-133662;31;São Paulo;SÃO PAULO;Pará;0;0;1;20;Branca;Ensino Fundamental Incompleto;756;1511010;;1;15/07/2014
-134248;39;São Paulo;São Paulo;Pará;0;1;1;39;Preta/Negra;Ensino Médio Incompleto;75;1109100;;0;07/07/2025
-134320;44;São Paulo;São Paulo;São Paulo;0;0;0;32;Parda;Ensino Superior Completo;580;5038040;São Paulo;0;15/07/2013
-134577;41;São Paulo;SãoPaulo;São Paulo;0;1;0;30;Branca;Ensino Médio Incompleto;36;4376070;São Paulo;0;15/08/2014
-134708;56;São Paulo;Carapicuiba;Bahia;0;;;34;Branca;Ensino Médio Incompleto;;6335110;Rio de Janeiro;0;15/07/2003
-135038;33;São Paulo;São Paulo;Maranhão;0;0;0;29;Branca;Ensino Superior Incompleto;208;3033020;São Paulo;1;10/08/2021
-135153;50;São Paulo;São Paulo;São Paulo;0;1;1;39;Parda;Ensino Fundamental Incompleto;1184;4313000;São Paulo;1;15/04/2014
-135845;35;São Paulo;São Paulo;Ceará;0;0;;25;Parda;Ensino Superior Incompleto;311;2520110;São Paulo;0;15/07/2014
-136096;37;Bahia;São Paulo;São Paulo;0;0;0;26;Preta/Negra;Ensino Superior Completo;730;1209000;São Paulo;1;12/08/2014
-136775;37;São Paulo;São Paulo;Pará;0;1;1;26;Parda;Ensino Médio Completo;179;1205001;São Paulo;1;09/09/2014
-136907;47;São Paulo;Itapevi;São Paulo;0;0;0;36;Branca;Ensino Médio Completo;264;6656500;São Paulo;0;18/08/2014
-137774;52;São Paulo;São Paulo;Maranhão;0;1;1;42;Branca;Ensino Médio Completo;148;1025000;São Paulo;0;15/05/2015
-138697;33;São Paulo;São Caetano do Sul;São Paulo;0;0;1;23;Parda;Ensino Superior Incompleto;569;9572450;São Paulo;0;15/03/2015
-141065;46;São Paulo;São Paulo;Pernambuco;0;0;0;34;Preta/Negra;Ensino Fundamental Completo;755;1327000;São Paulo;1;13/05/2014
-143749;37;São Paulo;;;0;0;0;34;Parda;Ensino Fundamental Incompleto;229;1036100;Rio Grande do Sul;0;19/08/2021
-144266;28;São Paulo;São Paulo;Alagoas;1;0;1;21;Parda;Ensino Médio Completo;450;4025010;São Paulo;1;26/09/2018
-147133;35;São Paulo;São Paulo;São Paulo;0;0;1;23;Branca;Ensino Médio Completo;783;1315000;São Paulo;1;15/07/2013
-148941;45;São Paulo;Santos;Alagoas;0;0;0;35;Preta/Negra;Ensino Médio Completo;193;11065300;São Paulo;1;31/07/2015
-149871;31;São Paulo;São Paulo;Ceará;0;1;1;27;Parda;Ensino Superior Completo;737;1107000;São Paulo;1;15/07/2021
-151969;38;São Paulo;São Paulo;Pará;0;1;1;32;Preta/Negra;Ensino Médio Incompleto;121;2030100;São Paulo;1;20/08/2019
-154901;31;São Paulo;São Paulo;Amapá;1;1;1;21;Parda;Ensino Médio Completo;342;4346000;São Paulo;0;12/10/2015
-155054;37;São Paulo;;;0;0;0;27;Parda;Ensino Superior Incompleto;46;4335120;São Paulo;1;12/04/2015
-156008;28;São Paulo;São Paulo;São Paulo;0;0;;20;Branca;Ensino Médio Completo;471;4542050;São Paulo;1;15/07/2017
-157985;34;São Paulo;São Paulo;Amazonas;0;1;1;24;Branca;Ensino Médio Completo;650;4303000;São Paulo;0;04/08/2016
-160028;36;São Paulo;São Paulo;Mato Grosso;0;0;0;27;Preta/Negra;Ensino Superior Incompleto;534;5876040;;0;15/07/2016
-161197;36;São Paulo;São Paulo;Pará;0;0;1;24;Branca;Ensino Fundamental Incompleto;147;2019000;Pará;1;15/07/2014
-161926;38;São Paulo;São Paulo;Rio Grande do Sul;0;1;0;19;Branca;Ensino Médio Completo;18;1532001;Rio Grande do Sul;1;15/07/2006
-162849;37;São Paulo;são paulo;Maranhão;0;0;0;20;Preta/Negra;Ensino Fundamental Completo;429;4369080;São Paulo;1;15/08/2008
-163465;42;São Paulo;São Paulo;Paraná;0;0;0;26;Parda;Ensino Superior Completo;644;3068010;São Paulo;0;15/07/2009
-164089;40;São Paulo;São Paulo;Ceará;1;1;1;21;Branca;Ensino Fundamental Incompleto;26;5401000;São Paulo;0;15/07/2006
-164318;29;São Paulo;São Paulo;Pará;1;1;1;20;Parda;Ensino Fundamental Incompleto;641;4161070;São Paulo;1;15/07/2016
-164329;33;São Paulo;são paulo;Amazonas;0;0;;23;Branca;Ensino Fundamental Incompleto;261;4461100;;0;15/07/2015
-168297;44;São Paulo;São Paulo;Pará;0;1;1;29;Branca;Ensino Fundamental Incompleto;137;1213002;São Paulo;0;09/09/2010
-172940;59;São Paulo;São Paulo;Bahia;0;;;32;Preta/Negra;Ensino Fundamental Incompleto;143;1318000;São Paulo;0;15/07/1998
-173062;34;São Paulo;São Paulo;Acre;0;0;0;28;Indigena;Ensino Médio Completo;458;2056020;;0;15/06/2019
-174716;29;São Paulo;Santo Andre;Amazonas;1;1;0;21;Branca;Ensino Médio Incompleto;455;9172180;São Paulo;0;15/07/2016
-175455;28;São Paulo;São Paulo;Pará;0;0;1;19;Branca;Ensino Fundamental Incompleto;360;4040033;São Paulo;1;03/10/2017
-175694;41;São Paulo;São Paulo;Pará;0;0;0;33;Branca;Ensino Superior Incompleto;1070;1212002;São Paulo;1;22/11/2016
-180298;45;São Paulo;São Paulo;Amazonas;0;0;0;40;Branca;Ensino Fundamental Incompleto;983;1211101;São Paulo;1;01/09/2020
-182179;33;São Paulo;São Paulo;São Paulo;0;1;1;25;Parda;Ensino Superior Completo;207;2210000;São Paulo;1;08/11/2017
-182802;28;Minas Gerais;Vespasiano;Piauí;0;1;1;20;Branca;Ensino Fundamental Incompleto;354;1304001;São Paulo;1;28/08/2017
-183349;28;São Paulo;São Paulo;São Paulo;0;0;1;20;Branca;Ensino Médio Incompleto;327;1246900;São Paulo;0;15/07/2017
-184290;31;Rio Grande do Sul;Porto Alegre;Pará;0;1;1;23;Parda;;151;1046010;São Paulo;0;10/02/2017
-185095;43;São Paulo;São Paulo;Amazonas;0;0;1;35;Parda;Ensino Superior Incompleto;405;1327000;São Paulo;0;24/10/2017
-186520;32;São Paulo;são paulo;Amazonas;0;0;1;25;Parda;Ensino Fundamental Incompleto;462;1220010;São Paulo;1;30/11/2017
-188517;33;São Paulo;;;0;0;0;24;Branca;Ensino Médio Completo;440;4121000;São Paulo;0;02/04/2016
-189520;27;São Paulo;São Paulo;São Paulo;0;0;0;20;Parda;Ensino Médio Completo;481;2017000;São Paulo;0;28/03/2018
-191041;27;São Paulo;São Paulo;Sergipe;0;0;0;25;Parda;Ensino Médio Completo;693;1545040;São Paulo;0;14/04/2023
-192184;25;São Paulo;São Paulo;Sergipe;0;0;1;18;Branca;Ensino Médio Incompleto;433;1530000;São Paulo;1;15/11/2017
-192818;29;São Paulo;São Paulo;Alagoas;0;0;0;22;Parda;Ensino Médio Completo;349;2013070;São Paulo;0;14/05/2018
-195046;33;São Paulo;São Paulo;São Paulo;0;1;1;20;Preta/Negra;Ensino Superior Completo;290;8370160;São Paulo;0;15/07/2012
-196330;44;São Paulo;São Paulo;São Paulo;0;0;0;37;Parda;Ensino Médio Completo;395;4812390;São Paulo;0;25/04/2018
-196454;31;São Paulo;São Paulo ;Pernambuco;0;0;0;26;Parda;Ensino Fundamental Completo;276;1318000;São Paulo;0;21/09/2020
-196531;36;São Paulo;São Paulo;Maranhão;0;1;1;30;Parda;Ensino Médio Completo;99;1209001;São Paulo;1;17/10/2018
-196630;32;São Paulo;São Paulo;Pará;0;0;0;32;Parda;Ensino Fundamental Incompleto;205;1033001;São Paulo;0;24/06/2025
-197473;26;São Paulo;São Paulo;Amazonas;0;1;1;19;Parda;Ensino Médio Incompleto;987;4327180;São Paulo;1;15/07/2018
-197528;37;São Paulo;são paulo;São Paulo;0;0;0;33;Indigena;Ensino Médio Incompleto;409;3210000;São Paulo;0;10/07/2021
-197803;31;São Paulo;São Paulo;São Paulo;0;1;1;22;Preta/Negra;Ensino Fundamental Completo;229;8441000;São Paulo;0;15/07/2016
-197842;29;São Paulo;São Paulo;Ceará;0;0;0;22;Branca;Ensino Médio Completo;343;1306000;Rio Grande do Sul;0;20/05/2018
-198000;55;São Paulo;Sao Paulo;Pernambuco;0;0;0;48;Branca;Ensino Fundamental Incompleto;514;1048000;São Paulo;1;10/03/2018
-199059;28;São Paulo;São Paulo;Maranhão;0;0;1;17;Branca;Ensino Médio Completo;520;4320040;São Paulo;0;15/07/2014
-199286;43;São Paulo;São Paulo;Amazonas;1;1;1;35;Branca;Ensino Médio Completo;375;4327180;Amazonas;1;15/05/2017
-199329;25;São Paulo;São Paulo;Amazonas;0;0;1;17;Parda;Ensino Médio Completo;40;4121000;Amazonas;0;19/07/2017
-199746;41;São Paulo;São Paulo;Amapá;0;1;0;34;Parda;Ensino Fundamental Incompleto;95;2248001;São Paulo;0;11/06/2018
-199758;56;São Paulo;Magda;São Paulo;0;1;1;56;Parda;Ensino Médio Incompleto;121;4308001;;1;26/06/2025
-199790;48;São Paulo;São Paulo;São Paulo;;;0;41;Branca;Ensino Médio Completo;323;4534013;São Paulo;1;12/06/2018
-200459;32;São Paulo;São Paulo;Pará;0;1;1;21;Indigena;Ensino Médio Incompleto;199;5042000;São Paulo;1;15/01/2015
-201883;42;São Paulo;São Paulo;Pernambuco;0;;0;32;Preta/Negra;Ensino Fundamental Incompleto;92;5663000;São Paulo;0;15/07/2015
-202902;27;São Paulo;São Paulo;Piauí;0;;0;22;Branca;Ensino Superior Incompleto;403;1221030;São Paulo;0;26/03/2021
-203265;49;São Paulo;São Paulo;São Paulo;0;;0;43;Parda;Ensino Fundamental Incompleto;689;1121000;São Paulo;1;13/02/2019
-204748;41;São Paulo;São Paulo;Minas Gerais;0;1;1;24;Amarela;Ensino Fundamental Completo;363;1305100;;1;15/07/2008
-205286;30;São Paulo;São Caetano do Sul;Pará;0;;1;20;Branca;Ensino Médio Incompleto;179;9530240;São Paulo;0;15/07/2015
-205787;30;São Paulo;São Paulo;São Paulo;0;;0;23;Parda;Ensino Médio Incompleto;652;4846670;São Paulo;0;04/10/2019
-208851;37;São Paulo;São Paulo;Rio de Janeiro;0;;0;32;Parda;Ensino Médio Incompleto;889;2254000;São Paulo;1;17/01/2020
-209084;36;São Paulo;São Paulo;Maranhão;0;1;1;32;Parda;Ensino Médio Incompleto;305;1205010;São Paulo;1;20/05/2021
-209094;37;São Paulo;São Paulo;Rio de Janeiro;1;1;1;22;Parda;Ensino Fundamental Incompleto;650;5663000;Rio de Janeiro;1;17/05/2010
-209861;48;São Paulo;São Paulo;São Paulo;0;1;1;19;Parda;Ensino Médio Incompleto;2;1539010;São Paulo;0;15/07/1996
-210284;35;São Paulo;Osasco;Ceará;0;;0;29;Parda;Pós Graduação ;184;6238150;São Paulo;0;30/07/2019
-210892;26;São Paulo;São Paulo;Amazonas;0;1;1;18;Parda;Ensino Médio Completo;515;1328010;Amazonas;0;15/07/2017
-212362;51;São Paulo;São Paulo;São Paulo;0;;0;40;Parda;Ensino Fundamental Incompleto;343;4470185;São Paulo;0;27/10/2014
-212723;32;São Paulo;São Paulo;Maranhão;0;;0;20;Parda;Ensino Fundamental Completo;1467;1107010;Maranhão;0;15/07/2013
-213169;26;São Paulo;São Paulo;Minas Gerais;1;1;0;21;Parda;Ensino Médio Incompleto;607;4414140;São Paulo;0;25/09/2019
-216172;34;São Paulo;São Paulo;Amazonas;0;;0;26;Parda;Ensino Superior Incompleto;109;4121020;Amazonas;1;15/12/2017
-217217;42;São Paulo;São Paulo;São Paulo;0;;0;31;Branca;Ensino Fundamental Incompleto;493;4430220;São Paulo;0;18/04/2014
-217291;31;São Paulo;São Paulo;Minas Gerais;0;;0;26;Parda;Ensino Médio Incompleto;419;1327000;São Paulo;1;20/01/2020
-218545;39;São Paulo;São Paulo;Pernambuco;0;;1;33;Parda;Ensino Médio Completo;100;1307001;Pernambuco;0;21/05/2019
-219512;36;São Paulo;São Paulo;Ceará;1;1;1;31;Branca;Ensino Médio Completo;649;6110260;São Paulo;1;17/02/2020
-219930;42;São Paulo;São Paulo;Minas Gerais;0;;0;33;Parda;Ensino Superior Completo;360;1323010;Rio de Janeiro;0;15/04/2017
-220274;31;São Paulo;São Paulo;Bahia;1;1;1;22;Parda;Ensino Médio Incompleto;181;4143010;São Paulo;1;15/07/2015
-220482;29;São Paulo;São Paulo;Rio de Janeiro;0;;0;22;Parda;Ensino Superior Completo;395;4051070;Rio de Janeiro;0;15/07/2018
-221521;29;São Paulo;São Paulo;Rio de Janeiro;0;;1;19;Preta/Negra;Ensino Superior Incompleto;593;4145010;Rio de Janeiro;1;20/10/2015
-221610;53;São Paulo;São Paulo;São Paulo;1;1;1;28;Preta/Negra;Ensino Fundamental Completo;72;4121000;São Paulo;0;15/07/2000
-221766;35;São Paulo;São Paulo;São Paulo;0;1;0;30;Branca;Ensino Médio Completo;179;4236010;São Paulo;0;14/07/2020
-222520;29;São Paulo;São Paulo;São Paulo;0;;1;24;Parda;Ensino Médio Incompleto;645;4057000;São Paulo;0;08/05/2020
-222584;27;São Paulo;São Paulo;São Paulo;1;1;0;20;Parda;Ensino Médio Incompleto;597;3040020;São Paulo;0;15/07/2018
-222690;29;São Paulo;São Paulo;Pará;0;;0;24;Parda;Ensino Médio Incompleto;310;3033020;São Paulo;1;08/11/2020
-223640;57;São Paulo;São Paulo;Bahia;0;;1;21;Branca;Ensino Médio Completo;804;1042020;;1;15/07/1989
-224842;40;São Paulo;São Paulo;Amazonas;0;;0;25;Branca;Ensino Médio Completo;418;1308020;Amazonas;0;15/07/2011
-224972;40;São Paulo;São Paulo;Pará;1;1;1;35;Preta/Negra;Ensino Médio Incompleto;658;2036022;São Paulo;1;27/10/2020
-227095;49;São Paulo;SÃO PAULO;Amazonas;0;;0;36;Amarela;Ensino Fundamental Incompleto;680;1327000;São Paulo;1;24/09/2012
-229727;37;São Paulo;São Paulo;São Paulo;0;;;32;Parda;Ensino Médio Completo;478;4377220;São Paulo;0;04/09/2021
-231000;30;São Paulo;São Paulo;Rio de Janeiro;0;;0;23;Parda;Ensino Superior Incompleto;565;1545040;São Paulo;1;04/05/2019
-231289;42;São Paulo;SÃO PAULO;Bahia;0;;;31;Amarela;Pós Graduação ;898;4021051;Bahia;1;15/07/2014
-231855;38;São Paulo;São Paulo;Ceará;0;;0;32;Branca;Ensino Médio Completo;385;4408080;São Paulo;1;15/07/2019
-236363;25;São Paulo;São Paulo;Bahia;0;1;1;21;Parda;Ensino Médio Completo;339;455003;Sergipe;0;15/04/2021
-237203;31;São Paulo;São Paulo;Maranhão;1;1;1;24;Branca;Ensino Médio Completo;398;1321001;Amazonas;0;15/07/2018
-238196;24;São Paulo;São Paulo;Amazonas;0;;1;21;Parda;Ensino Médio Completo;482;1220000;São Paulo;0;03/04/2022
-238967;40;São Paulo;São Paulo;Pará;0;;1;30;Branca;Ensino Fundamental Incompleto;262;4121000;;1;07/01/2015
-239291;48;São Paulo;São Paulo;Amazonas;1;1;1;24;Parda;Sem escolaridade;113;8577770;Amazonas;1;15/01/2001
-239616;51;São Paulo;São Paulo;São Paulo;;;0;24;Preta/Negra;Ensino Fundamental Completo;999;4016030;;0;15/03/1999
-240002;35;São Paulo;são paulo;Minas Gerais;0;1;1;26;Parda;Ensino Fundamental Incompleto;561;1538000;São Paulo;0;15/07/2016
-240253;30;São Paulo;São Paulo;Rio Grande do Norte;1;;1;27;Branca;Sem escolaridade;216;4119062;São Paulo;1;02/11/2022
-241267;36;São Paulo;São Paulo;Minas Gerais;0;1;1;25;Branca;Ensino Médio Completo;497;1221000;Minas Gerais;1;15/07/2014
-242227;48;São Paulo;São Paulo;Ceará;0;1;0;41;Branca;Ensino Médio Completo;850;4113040;São Paulo;1;15/07/2018
-242390;31;São Paulo;São Paulo;Amazonas;0;;1;23;Preta/Negra;Ensino Médio Incompleto;482;2066031;Goiás;1;30/11/2017
-243137;24;São Paulo;São Paulo;Amazonas;0;1;1;21;Branca;Ensino Fundamental Incompleto;544;4119001;São Paulo;0;13/05/2022
-244544;29;São Paulo;São Paulo;Rio Grande do Norte;0;1;;20;Branca;Ensino Médio Incompleto;104;1324001;Rio Grande do Norte;0;15/07/2016
-245205;27;São Paulo;São Paulo;Pará;1;1;1;19;Branca;Ensino Fundamental Incompleto;454;3059001;São Paulo;1;15/07/2017
-246340;20;São Paulo;São Paulo;Pará;1;;1;17;Parda;Ensino Médio Incompleto;624;4121020;São Paulo;1;08/04/2022
-246606;29;São Paulo;São Paulo;Paraíba;0;;0;27;Parda;Ensino Médio Incompleto;394;4319000;São Paulo;1;24/10/2022
-247050;33;São Paulo;São Paulo;Ceará;0;;0;18;Branca;Ensino Fundamental Completo;832;1425080;;0;15/07/2010
-247195;32;São Paulo;Sao Paulo;Amazonas;0;;0;30;Branca;Ensino Superior Incompleto;162;1046010;São Paulo;0;09/06/2023
-247201;30;São Paulo;São Paulo;Acre;0;;0;26;Preta/Negra;Ensino Fundamental Completo;545;9015640;Goiás;1;15/07/2021
-247286;37;São Paulo;franco da rocha;Pará;0;;0;34;Parda;Ensino Médio Incompleto;440;7810690;São Paulo;1;15/08/2022
-247694;36;São Paulo;São Paulo;Amazonas;0;;0;22;Amarela;Ensino Superior Incompleto;695;1327000;Amazonas;0;15/07/2011
-248754;32;São Paulo;São Paulo;São Paulo;1;;1;29;Parda;Ensino Médio Completo;703;5686050;São Paulo;0;27/10/2022
-249242;41;São Paulo;São Paulo;Pernambuco;0;;0;38;Branca;Ensino Médio Completo;361;4127000;São Paulo;1;16/11/2022
-249445;47;São Paulo;São Paulo;Alagoas;0;;0;45;Branca;Ensino Fundamental Incompleto;657;8235190;São Paulo;1;21/11/2022
-250417;26;São Paulo;São Paulo;Ceará;1;;1;22;Branca;Ensino Médio Incompleto;899;4028002;São Paulo;0;26/02/2022
-250939;30;São Paulo;Carapicuiba;Piauí;1;1;1;28;Branca;Ensino Médio Incompleto;549;6342140;São Paulo;0;01/11/2023
-251260;34;São Paulo;São Paulo;São Paulo;0;;0;29;Parda;Ensino Médio Completo;909;1317000;;0;15/07/2021
-251295;34;São Paulo;São Paulo;São Paulo;0;;0;31;Preta/Negra;Ensino Médio Completo;136;3728200;São Paulo;0;17/12/2022
-251296;30;São Paulo;São Paulo;Pará;0;;1;28;Parda;Ensino Fundamental Incompleto;265;1140001;São Paulo;1;23/01/2023
-252290;32;São Paulo;São Paulo;São Paulo;0;;0;30;Parda;Ensino Superior Completo;653;4139060;São Paulo;0;12/01/2022
-252339;21;São Paulo;São Paulo;São Paulo;1;;1;19;Branca;Ensino Fundamental Incompleto;472;2212060;São Paulo;0;23/02/2023
-253184;31;São Paulo;São Paulo;Rio de Janeiro;0;1;1;27;Parda;Ensino Fundamental Incompleto;917;235010;Rio de Janeiro;0;15/07/2021
-253313;32;São Paulo;São Paulo;São Paulo;0;;0;27;Parda;Ensino Fundamental Completo;187;1020010;Rio de Janeiro;0;01/12/2021
-253559;30;São Paulo;São Paulo;Amazonas;0;;0;28;Parda;Ensino Médio Incompleto;210;4126070;São Paulo;0;28/03/2023
-253877;36;São Paulo;São Paulo;Pará;;;;29;Branca;Ensino Fundamental Incompleto;349;2036022;São Paulo;0;15/07/2018
-255899;31;São Paulo;São Paulo;Bahia;0;;1;18;Parda;Ensino Fundamental Completo;596;447020;Bahia;0;15/07/2013
-257008;38;São Paulo;São Paulo;São Paulo;0;;0;36;Branca;Ensino Médio Completo;1073;1517000;São Paulo;0;17/07/2023
-257027;31;Minas Gerais;Santa Luzia;Bahia;1;;1;29;Parda;Ensino Médio Incompleto;674;33140840;São Paulo;0;17/07/2023
-257364;21;São Paulo;São Paulo;Roraima;0;;1;19;Branca;Ensino Superior Completo;595;1508010;São Paulo;0;25/07/2023
-257711;32;São Paulo;São Paulo;Acre;0;;1;30;Branca;Ensino Fundamental Completo;132;4427020;São Paulo;1;08/07/2023
-257921;45;São Paulo;São Paulo;Paraná;0;;0;33;Parda;Ensino Médio Incompleto;457;3050020;;1;15/07/2013
-257924;31;São Paulo;São Paulo;Bahia;0;;;19;Branca;Ensino Médio Completo;714;5415050;;1;15/07/2013
-258068;25;São Paulo;São Paulo;Amazonas;0;1;1;21;Branca;Ensino Fundamental Incompleto;661;4194260;São Paulo;1;15/01/2022
-258069;27;São Paulo;são paulo;Pará;0;;0;24;Branca;Ensino Médio Incompleto;264;2727000;São Paulo;1;15/07/2022
-258298;29;São Paulo;São Paulo;Goiás;0;;0;27;Parda;Ensino Médio Completo;459;13250000;São Paulo;0;24/08/2023
-258376;31;São Paulo;São Paulo;Paraná;0;;0;30;Parda;Ensino Superior Incompleto;665;6901740;São Paulo;0;28/08/2023
-258536;29;São Paulo;São Paulo;Bahia;0;;0;27;Parda;Ensino Médio Completo;479;5567040;São Paulo;0;30/08/2023
-259836;29;São Paulo;São Paulo;Ceará;0;;0;27;Branca;Ensino Médio Incompleto;586;1512040;São Paulo;0;09/06/2023
-259868;25;São Paulo;São Paulo;Maranhão;0;;0;24;Branca;Ensino Médio Completo;596;1318002;São Paulo;0;07/11/2024
-260635;52;São Paulo;São Paulo;São Paulo;0;;0;39;Parda;Ensino Fundamental Incompleto;498;4119062;;0;15/07/2012
-260684;21;São Paulo;São Paulo;Acre;0;;0;20;Branca;Ensino Médio Completo;463;4126070;São Paulo;0;13/11/2023
-261654;30;São Paulo;São Paulo;São Paulo;0;;0;23;Branca;Ensino Superior Incompleto;193;1202001;São Paulo;0;30/10/2018
-262659;38;São Paulo;São Paulo;Minas Gerais;1;;1;17;Parda;Ensino Fundamental Incompleto;429;1504010;;0;15/07/2004
-265124;27;São Paulo;Americanópolis;Distrito Federal;1;;1;26;Branca;Ensino Médio Completo;248;4427020;São Paulo;1;04/09/2024
-265436;24;São Paulo;São Paulo;Rio Grande do Sul;;;0;23;Branca;Ensino Fundamental Completo;528;1316010;São Paulo;0;17/04/2024
-265770;41;São Paulo;São Paulo;Rio de Janeiro;0;;0;32;Indigena;Ensino Superior Incompleto;186;4343040;Rio de Janeiro;0;15/06/2016
-267644;28;São Paulo;Sao Paulo;Minas Gerais;0;1;1;22;Branca;Ensino Médio Completo;158;0;São Paulo;0;15/07/2019
-267654;23;São Paulo;São Paulo;Amazonas;0;;0;22;Branca;Ensino Médio Completo;373;4119062;São Paulo;0;27/06/2024
-267930;28;São Paulo;São Paulo;Pará;1;;1;24;Branca;Ensino Fundamental Incompleto;248;4121000;São Paulo;1;15/07/2021
-268140;25;São Paulo;São Paulo;Maranhão;0;;0;24;Preta/Negra;Ensino Médio Completo;304;4208001;São Paulo;0;16/07/2024
-268977;34;São Paulo;São Paulo;Minas Gerais;0;;;29;Parda;Ensino Médio Incompleto;631;4119001;Sergipe;1;15/07/2020
+﻿id_crt;idade_atual;uf_residencia;mun_residencia;estado_de_nascimento;falha_atual;falha_previa;abandono_documentado;idade_diagnostico;raca/cor;escolaridade;nadir_cd4;cep;uf_diagnostico;silicone_industrial;data_diagnostico;sifilis_diag;sifilis_ist_prev;outra_sifilis
+1788;67;São Paulo;São Paulo;Pernambuco;0;0;0;42;Parda;Ensino Superior Completo;275;1526000;São Paulo;0;15/07/2000;0;1;1
+3148;65;São Paulo;São Paulo;São Paulo;0;1;1;28;Parda;Ensino Fundamental Incompleto;254;1209010;São Paulo;0;08/02/1988;1;1;1
+15645;64;São Paulo;São Paulo;Bahia;0;0;0;31;Branca;Ensino Fundamental Incompleto;82;3295100;São Paulo;0;25/02/1992;0;0;
+15871;65;São Paulo;São Paulo;São Paulo;0;1;1;24;Preta/Negra;Ensino Fundamental Incompleto;6;1201001;São Paulo;0;15/07/1984;0;1;0
+16618;48;São Paulo;;;0;1;1;27;Branca;Ensino Fundamental Completo;105;13331633;São Paulo;0;15/07/2004;0;1;0
+17306;57;São Paulo;São Paulo;Piauí;0;1;1;27;Branca;Ensino Fundamental Completo;195;1512010;São Paulo;0;24/01/1995;1;1;1
+17607;66;São Paulo;São Paulo;Amazonas;0;1;0;35;Preta/Negra;Ensino Superior Completo;47;1040000;Amazonas;0;14/12/1994;1;1;1
+19917;68;São Paulo;São Paulo;Piauí;0;1;0;38;Preta/Negra;Ensino Fundamental Incompleto;47;1036100;São Paulo;0;20/10/1995;0;1;1
+20663;54;São Paulo;São Paulo;Paraná;0;0;0;24;Parda;Ensino Médio Completo;189;1226000;Paraná;1;15/07/1995;0;1;0
+22118;66;São Paulo;São Paulo;São Paulo;0;1;0;37;Preta/Negra;Ensino Médio Incompleto;273;1047000;São Paulo;0;15/07/1996;0;1;1
+22335;59;São Paulo;Santo André;São Paulo;0;1;0;31;Parda;Ensino Fundamental Incompleto;15;9041140;São Paulo;1;16/12/1996;0;0;
+24590;75;São Paulo;São Paulo;Rio de Janeiro;0;1;0;46;Parda;Ensino Fundamental Incompleto;184;1221040;São Paulo;0;27/01/1997;0;1;0
+24914;60;São Paulo;Osasco;São Paulo;0;1;1;30;Parda;Ensino Médio Completo;1;6026000;São Paulo;1;15/05/1995;0;0;
+25606;76;São Paulo;São Paulo;Minas Gerais;0;1;1;36;Branca;Sem escolaridade;105;1319000;;1;15/07/1985;0;1;0
+27396;54;São Paulo;São Paulo;São Paulo;0;0;0;41;Branca;Ensino Superior Completo;454;1306010;São Paulo;1;03/05/2012;1;1;1
+28913;63;São Paulo;São Paulo;Maranhão;0;1;0;36;Preta/Negra;Ensino Médio Completo;214;4411090;São Paulo;1;15/07/1998;1;1;1
+29005;51;São Paulo;São Paulo;Ceará;1;0;1;39;Branca;Ensino Médio Incompleto;622;3102070;São Paulo;1;18/10/2012;1;1;1
+29093;50;São Paulo;São Paulo;Pará;0;1;1;23;Branca;Ensino Médio Incompleto;24;5740300;São Paulo;1;15/03/1998;0;0;
+29629;73;São Paulo;São paulo;São Paulo;0;1;1;46;Parda;Ensino Médio Completo;156;1225030;São Paulo;0;15/03/1999;0;1;1
+29741;50;São Paulo;São Paulo;Maranhão;0;0;0;23;Parda;Ensino Fundamental Completo;289;1212002;São Paulo;0;26/02/1999;0;1;0
+30386;63;São Paulo;São Paulo;São Paulo;0;0;0;29;Branca;Ensino Fundamental Completo;125;4514041;São Paulo;0;15/07/1991;0;0;
+30590;45;São Paulo;São Bernardo do Campo;São Paulo;0;0;0;19;Branca;Ensino Médio Completo;109;9894060;São Paulo;1;15/07/1999;0;0;
+30930;69;São Paulo;São Paulo;São Paulo;0;;0;43;Parda;Ensino Superior Incompleto;47;1319070;São Paulo;1;15/06/1999;0;0;
+32201;63;São Paulo;Sao Paulo;São Paulo;0;1;1;38;Branca;Ensino Médio Completo;210;1222001;São Paulo;0;15/07/1999;0;1;0
+32568;45;São Paulo;São Paulo;São Paulo;0;1;1;31;Branca;Ensino Superior Incompleto;621;4658241;São Paulo;0;15/07/2010;0;1;0
+33416;58;São Paulo;São Paulo;São Paulo;0;0;0;20;Parda;Ensino Fundamental Incompleto;553;8330260;São Paulo;0;15/07/1987;0;1;0
+33946;58;São Paulo;Sao Paulo;Ceará;0;1;1;32;Preta/Negra;Ensino Fundamental Incompleto;58;5069030;;1;15/07/1999;0;1;1
+36259;53;São Paulo;São Paulo;Pará;0;0;0;36;Branca;Ensino Médio Completo;960;1303010;;1;15/07/2008;0;1;1
+37310;52;São Paulo;São Paulo;Pernambuco;1;1;1;28;Parda;Ensino Médio Completo;94;4377200;São Paulo;1;28/08/2001;1;1;0
+37758;48;São Paulo;São Paulo;Bahia;0;0;0;24;Parda;Ensino Fundamental Incompleto;285;2227090;São Paulo;1;16/01/2001;1;1;0
+38791;52;São Paulo;São Paulo;São Paulo;1;0;0;24;Parda;Ensino Médio Incompleto;274;3650020;;1;15/07/1997;0;0;
+39055;60;São Paulo;;;0;0;0;43;Parda;Ensino Superior Completo;112;1326020;São Paulo;0;06/08/2009;0;0;
+41884;46;São Paulo;São Paulo;Amazonas;0;1;1;26;Branca;Ensino Médio Incompleto;282;1221010;;1;15/07/2005;0;0;
+43233;53;Pernambuco;Recife;Pernambuco;0;1;1;29;Parda;Ensino Fundamental Completo;9;1107000;São Paulo;1;27/07/2001;1;1;1
+44029;46;São Paulo;São Paulo;Paraná;0;0;0;23;Branca;Ensino Médio Incompleto;133;3964020;São Paulo;1;18/01/2002;0;0;
+44047;41;São Paulo;São Paulo;São Paulo;0;0;0;26;Parda;Ensino Médio Incompleto;553;2377130;São Paulo;1;15/07/2010;0;1;0
+44523;51;São Paulo;São Paulo;São Paulo;0;0;0;27;Branca;Ensino Médio Completo;1006;8420050;São Paulo;0;15/12/2001;0;0;
+46290;51;São Paulo;São Paulo;Pernambuco;0;0;1;29;Parda;Ensino Médio Completo;129;4324170;São Paulo;1;12/02/2002;0;0;
+47423;65;São Paulo;Sao Paulo;Rio Grande do Sul;0;0;0;41;Parda;Ensino Superior Completo;219;1150011;São Paulo;0;12/01/2001;0;0;
+51793;47;São Paulo;Cidade Nautica - Sao Vicente;Pernambuco;0;1;1;25;Branca;Ensino Superior Completo;82;11350300;São Paulo;0;09/08/2003;0;1;1
+53413;43;São Paulo;São Paulo;Minas Gerais;0;0;0;31;Branca;Ensino Médio Incompleto;154;5549180;São Paulo;0;25/07/2013;0;0;
+54451;62;São Paulo;São Paulo;Minas Gerais;1;0;1;41;Parda;Ensino Fundamental Completo;40;5544000;São Paulo;0;15/07/2004;0;0;
+56911;55;São Paulo;São Paulo;Pernambuco;0;0;;34;Parda;Sem escolaridade;271;4856060;São Paulo;1;11/09/2004;0;1;0
+57989;57;São Paulo;Mauá;São Paulo;0;0;1;57;Preta/Negra;Ensino Fundamental Completo;380;9371317;;1;13/08/2025;0;1;1
+58370;41;São Paulo;São Paulo;São Paulo;0;0;0;21;Parda;Ensino Fundamental Incompleto;331;5634010;São Paulo;0;15/07/2005;0;1;0
+58836;36;São Paulo;São Paulo;São Paulo;0;1;1;15;Parda;Ensino Fundamental Incompleto;36;5223050;São Paulo;1;15/06/2004;0;1;1
+60014;57;São Paulo;São paulo;Rio de Janeiro;0;1;1;38;Branca;Ensino Fundamental Completo;53;1301000;São Paulo;1;11/11/2005;0;1;1
+60533;51;São Paulo;Diadema;São Paulo;0;0;0;31;Parda;Ensino Médio Completo;249;9972240;São Paulo;0;16/01/2006;0;0;
+62940;47;São Paulo;São Paulo;São Paulo;0;0;1;23;Parda;Ensino Médio Incompleto;207;1314001;São Paulo;0;15/07/2001;0;1;0
+63050;58;São Paulo;São Paulo;Minas Gerais;0;0;0;31;Parda;Ensino Médio Completo;15;1319070;;1;15/07/1999;1;1;1
+63381;61;São Paulo;São Paulo;Rio Grande do Sul;0;;0;20;Parda;Ensino Fundamental Incompleto;572;4011033;Rio Grande do Sul;0;15/07/1984;0;1;0
+65894;49;São Paulo;Sao Paulo;São Paulo;0;0;;30;Branca;Ensino Médio Completo;204;5717280;São Paulo;0;15/06/2006;0;1;0
+66530;57;São Paulo;Maua;Rio Grande do Norte;0;1;1;38;Branca;Ensino Fundamental Incompleto;349;9321590;São Paulo;1;25/10/2005;0;1;1
+67139;52;São Paulo;São Paulo;São Paulo;0;0;0;34;Parda;Ensino Fundamental Incompleto;778;4283040;São Paulo;0;04/12/2007;0;0;
+69537;46;São Paulo;São Paulo;São Paulo;;1;1;23;Preta/Negra;Ensino Fundamental Incompleto;257;1107000;São Paulo;1;15/07/2002;0;1;0
+72565;47;São Paulo;SÃO PAULO;São Paulo;0;0;0;30;Parda;Ensino Médio Completo;163;1214000;São Paulo;0;19/05/2008;1;1;1
+73424;36;São Paulo;São Paulo;Pará;0;0;0;18;Parda;Ensino Fundamental Completo;584;4163210;Pará;1;14/08/2007;0;1;0
+75220;62;São Paulo;Bauru;São Paulo;0;0;0;33;Parda;Ensino Médio Completo;313;4139050;São Paulo;1;15/07/1996;0;0;
+75821;47;São Paulo;São Paulo;São Paulo;1;1;1;29;Preta/Negra;Ensino Superior Incompleto;51;8122180;São Paulo;0;15/07/2008;0;1;1
+76618;48;São Paulo;;;0;1;0;28;Preta/Negra;Ensino Fundamental Completo;53;13331633;São Paulo;0;15/07/2005;0;0;
+76963;39;São Paulo;São Paulo;São Paulo;0;1;1;25;Branca;Ensino Médio Completo;687;4305020;São Paulo;1;15/03/2011;0;1;1
+77617;45;Pernambuco;Recife;Minas Gerais;0;1;1;22;Preta/Negra;Ensino Médio Completo;217;52090841;Minas Gerais;1;15/07/2002;0;1;0
+79190;43;São Paulo;São Paulo;São Paulo;0;0;0;29;Parda;Ensino Fundamental Incompleto;1227;3257150;São Paulo;0;15/07/2011;0;0;
+79250;44;São Paulo;São Paulo;São Paulo;0;0;0;23;Parda;Ensino Médio Completo;329;2326180;São Paulo;1;13/01/2004;0;1;0
+79292;53;São Paulo;São Paulo;Ceará;0;0;0;36;Parda;Ensino Fundamental Incompleto;351;8220210;São Paulo;1;30/06/2009;1;1;1
+79386;52;São Paulo;São Paulo;São Paulo;0;1;1;26;Preta/Negra;Ensino Médio Completo;336;4858400;São Paulo;1;15/07/1999;0;0;
+79402;51;São Paulo;São Paulo;São Paulo;0;0;0;30;Parda;Ensino Médio Completo;316;36480220;São Paulo;0;15/07/2004;0;0;
+79661;55;São Paulo;São Paulo;Bahia;0;0;0;39;Indigena;Ensino Fundamental Completo;355;1154020;São Paulo;1;15/11/2009;0;0;
+80013;53;São Paulo;São Paulo;São Paulo;0;0;0;25;Branca;Ensino Superior Completo;800;4661100;São Paulo;0;15/07/1997;0;0;
+80082;33;São Paulo;São Paulo;São Paulo;0;0;0;27;Branca;Ensino Médio Incompleto;417;4130100;São Paulo;0;19/12/2019;0;1;1
+81873;45;São Paulo;São Paulo;Ceará;0;0;0;22;Branca;Ensino Médio Completo;12;3694080;São Paulo;1;15/07/2002;0;1;1
+82501;47;São Paulo;São Paulo;Ceará;0;1;0;32;Preta/Negra;Ensino Superior Completo;19;1316030;São Paulo;1;01/05/2010;0;1;0
+82702;42;São Paulo;São Paulo;Amazonas;0;1;0;25;Parda;Ensino Fundamental Completo;236;1304001;São Paulo;1;15/07/2009;1;1;1
+83643;46;São Paulo;São Paulo;Pará;0;0;0;43;Parda;Ensino Fundamental Incompleto;247;2032020;São Paulo;0;15/07/2022;0;1;0
+83679;36;São Paulo;São Paulo;São Paulo;0;0;1;25;Branca;Ensino Médio Completo;374;4026000;São Paulo;1;03/12/2014;0;1;1
+83980;56;São Paulo;São Paulo;São Paulo;0;0;0;46;Indigena;Ensino Médio Completo;296;1003000;São Paulo;1;23/12/2015;0;1;1
+84509;43;São Paulo;São Paulo;São Paulo;1;1;1;26;Branca;Ensino Médio Incompleto;199;8151590;São Paulo;0;31/10/2008;0;1;0
+84829;47;São Paulo;São Paulo;São Paulo;0;0;0;32;Branca;Ensino Médio Completo;336;556800;São Paulo;0;15/05/2010;1;0;
+86055;44;São Paulo;São Paulo;Amazonas;0;0;0;29;Branca;Ensino Médio Completo;136;3544000;São Paulo;1;25/08/2010;0;1;1
+86236;36;São Paulo;São Paulo;São Paulo;0;0;1;30;Parda;Ensino Superior Incompleto;1058;4360001;;0;15/07/2019;0;0;
+86688;38;São Paulo;São Paulo;Amazonas;0;1;1;23;Branca;Ensino Médio Completo;169;1314000;São Paulo;1;09/08/2010;0;1;1
+87390;43;São Paulo;São Paulo;São Paulo;0;1;0;23;Branca;Ensino Médio Completo;32;6843151;São Paulo;0;06/10/2005;0;1;1
+87497;43;São Paulo;são paulo;Pará;0;0;0;29;Parda;Ensino Fundamental Completo;456;4405000;São Paulo;1;16/11/2010;0;1;0
+87918;51;São Paulo;São Paulo;Paraná;0;0;0;40;Preta/Negra;Ensino Médio Completo;381;1221001;São Paulo;0;05/12/2014;0;1;0
+87919;49;São Paulo;São Paulo;Rio Grande do Norte;1;0;1;35;Branca;Ensino Superior Completo;441;2031010;São Paulo;1;23/11/2010;1;1;1
+88364;35;São Paulo;São Paulo;Amazonas;0;0;1;20;Branca;Ensino Fundamental Incompleto;180;1425001;São Paulo;1;12/06/2010;0;1;1
+88407;39;São Paulo;São Paulo;São Paulo;0;0;0;32;Parda;Ensino Médio Completo;801;4269001;São Paulo;0;05/11/2018;0;1;1
+89145;45;São Paulo;São Paulo;Ceará;0;0;1;27;Parda;Ensino Médio Completo;55;1109000;Ceará;1;15/07/2007;0;1;1
+89547;37;São Paulo;São Paulo;São Paulo;0;0;0;32;Branca;Ensino Fundamental Incompleto;732;3657070;São Paulo;1;15/03/2020;0;0;
+89643;42;São Paulo;;;0;0;;28;Branca;Ensino Médio Completo;205;3180190;;1;15/12/2010;0;1;1
+89807;41;São Paulo;São Paulo;Rio de Janeiro;0;1;1;26;Branca;Ensino Médio Completo;234;3164140;São Paulo;0;15/07/2010;0;0;
+89937;57;São Paulo;São Paulo;São Paulo;0;1;;21;Preta/Negra;Ensino Fundamental Completo;313;1312000;;1;15/07/1989;0;1;0
+92548;35;São Paulo;São Paulo;Rondônia;0;0;0;22;Branca;Ensino Superior Incompleto;318;1046010;São Paulo;0;22/10/2012;0;0;
+94457;42;São Paulo;São Paulo;São Paulo;0;0;0;35;Branca;Ensino Médio Completo;473;2235010;São Paulo;0;28/08/2018;0;1;0
+94458;39;São Paulo;Suzano;São Paulo;0;0;0;27;Branca;Ensino Médio Completo;882;1548010;São Paulo;0;15/11/2012;0;0;
+94557;46;São Paulo;São Paulo;Bahia;0;0;1;27;Branca;Ensino Superior Incompleto;23;4231020;;1;15/07/2006;0;1;0
+96742;48;São Paulo;são paulo;Ceará;0;0;0;27;Branca;Ensino Fundamental Incompleto;742;1319000;São Paulo;1;30/12/2004;0;0;
+98276;37;São Paulo;São Paulo;Bahia;0;0;0;25;Preta/Negra;Ensino Superior Incompleto;66;4026090;São Paulo;0;15/07/2013;0;1;0
+99836;56;São Paulo;São Paulo;São Paulo;0;;;39;Branca;Ensino Fundamental Incompleto;605;1319070;São Paulo;1;15/07/2008;0;1;0
+103931;35;São Paulo;São Paulo;Piauí;0;0;0;21;Amarela;Ensino Superior Completo;373;1508000;São Paulo;1;15/07/2011;1;1;1
+104816;66;São Paulo;São Paulo;Espírito Santo;0;1;0;37;Parda;Ensino Médio Completo;585;4248060;;0;15/07/1996;0;0;
+105650;39;São Paulo;São Paulo;Ceará;0;0;1;24;Branca;Ensino Fundamental Completo;303;4401090;São Paulo;1;23/11/2010;0;1;1
+107487;38;São Paulo;Jaú;São Paulo;0;1;1;18;Branca;Ensino Superior Completo;193;17204110;São Paulo;0;21/02/2006;0;1;0
+107977;37;São Paulo;São Paulo;São Paulo;0;0;0;26;Branca;Ensino Fundamental Completo;545;6654220;São Paulo;0;19/11/2013;0;0;
+108447;43;São Paulo;São Paulo;São Paulo;0;0;0;29;Branca;Ensino Médio Completo;48;1319070;São Paulo;0;03/07/2012;0;1;0
+109661;58;São Paulo;São Paulo;São Paulo;0;0;1;43;Branca;Ensino Superior Completo;45;4340040;São Paulo;1;15/07/2010;0;1;0
+110029;63;São Paulo;São Paulo;Bahia;0;0;1;30;Branca;Ensino Superior Completo;346;1531000;São Paulo;1;15/07/1992;0;1;0
+111561;37;São Paulo;São Paulo;Pernambuco;0;0;0;23;Preta/Negra;Ensino Médio Completo;526;1306030;São Paulo;0;05/03/2012;0;1;1
+112482;42;São Paulo;São Paulo;Tocantins;0;1;1;30;Branca;Ensino Fundamental Incompleto;216;1524000;São Paulo;1;19/02/2013;1;1;1
+113033;46;São Paulo;São Paulo;Ceará;0;0;1;36;Parda;Ensino Fundamental Completo;346;1315000;São Paulo;1;12/09/2015;1;1;1
+113257;39;São Paulo;São Paulo;Pernambuco;0;0;0;28;Branca;Ensino Médio Completo;340;1315000;São Paulo;1;22/08/2014;0;1;0
+113550;49;São Paulo;Maua;Ceará;0;1;;23;Parda;Ensino Superior Completo;28;9340710;São Paulo;0;15/07/1999;0;0;
+114183;42;São Paulo;SÃO PAULO;São Paulo;0;0;1;29;Branca;Ensino Superior Incompleto;996;4416165;São Paulo;1;15/07/2012;1;1;1
+115594;47;São Paulo;São Paulo;Pará;0;0;1;20;Parda;Ensino Fundamental Incompleto;649;2036021;Pará;0;15/07/1998;0;1;1
+117561;35;São Paulo;São Paulo;São Paulo;0;0;0;26;Parda;Ensino Superior Completo;332;3379080;São Paulo;0;15/07/2016;0;1;1
+118764;53;São Paulo;São Paulo;Minas Gerais;0;0;0;19;Branca;Ensino Fundamental Completo;200;1221000;São Paulo;1;15/07/1991;0;0;
+119840;47;São Paulo;São Paulo;Paraíba;0;1;1;35;Parda;Ensino Médio Completo;179;1303901;São Paulo;1;15/07/2013;1;1;1
+120232;36;São Paulo;São Paulo;Pará;0;1;1;24;Preta/Negra;Ensino Médio Completo;367;4057000;São Paulo;0;08/12/2013;1;1;1
+122849;46;São Paulo;São Paulo;São Paulo;1;0;0;23;Parda;Ensino Fundamental Incompleto;426;1221001;São Paulo;0;15/07/2002;0;1;1
+122922;54;São Paulo;São Paulo;São Paulo;1;1;1;40;Preta/Negra;Ensino Fundamental Completo;1149;3968010;São Paulo;0;15/07/2011;0;0;
+123398;51;São Paulo;São Paulo;Paraíba;;;0;30;Branca;Ensino Médio Completo;552;5165180;São Paulo;0;15/07/2004;0;1;1
+123844;37;São Paulo;São Paulo;Piauí;0;1;1;25;Parda;Ensino Médio Incompleto;716;8032460;São Paulo;0;16/12/2013;0;0;
+124636;54;São Paulo;São Paulo;Piauí;0;0;0;48;Branca;Ensino Médio Completo;530;1036100;São Paulo;1;12/03/2019;1;1;1
+124809;57;São Paulo;São Paulo;Pará;;;;53;Parda;Ensino Fundamental Completo;738;4163210;Pará;1;14/12/2020;0;1;0
+126253;45;São Paulo;São Paulo;Pernambuco;0;0;1;34;Branca;;510;1225020;São Paulo;1;22/10/2013;0;1;1
+126398;34;NA;Londres;Pará;0;0;1;22;Parda;Ensino Médio Completo;789;1312000;;1;10/06/2013;0;1;1
+126814;40;São Paulo;São Paulo;Rio de Janeiro;0;0;1;29;Branca;Ensino Médio Completo;496;1214000;São Paulo;1;27/05/2014;1;1;1
+127152;38;São Paulo;São Paulo;Pará;0;1;1;27;Parda;Ensino Fundamental Incompleto;364;2543010;São Paulo;1;11/08/2013;1;1;0
+128133;41;São Paulo;São Paulo;Amazonas;0;0;1;29;Branca;Ensino Fundamental Completo;425;1429020;São Paulo;0;12/09/2013;0;1;0
+129988;34;São Paulo;São Paulo;Pará;0;0;0;28;Parda;Ensino Superior Incompleto;246;1303001;São Paulo;0;01/04/2019;0;1;1
+130505;33;São Paulo;São Paulo;Amazonas;1;0;1;26;Parda;Ensino Médio Completo;357;4571090;Paraná;1;15/07/2018;1;1;0
+131259;32;São Paulo;são paulo;Goiás;0;0;1;15;Parda;Ensino Fundamental Completo;559;4632020;São Paulo;1;15/07/2008;0;1;0
+131693;43;São Paulo;São Paulo;Amazonas;0;0;0;39;Parda;Ensino Médio Incompleto;402;1207001;São Paulo;1;06/09/2021;1;1;1
+132206;37;São Paulo;São Paulo;São Paulo;0;0;0;30;Parda;Ensino Fundamental Completo;966;1316050;Rio Grande do Norte;0;15/07/2018;0;0;
+133017;30;São Paulo;São Paulo;Amazonas;0;1;1;20;Preta/Negra;Ensino Fundamental Incompleto;153;2464000;São Paulo;0;16/02/2016;1;1;1
+133662;31;São Paulo;SÃO PAULO;Pará;0;0;1;20;Branca;Ensino Fundamental Incompleto;756;1511010;;1;15/07/2014;1;1;1
+134248;39;São Paulo;São Paulo;Pará;0;1;1;39;Preta/Negra;Ensino Médio Incompleto;75;1109100;;0;07/07/2025;0;0;
+134320;44;São Paulo;São Paulo;São Paulo;0;0;0;32;Parda;Ensino Superior Completo;580;5038040;São Paulo;0;15/07/2013;0;0;
+134577;41;São Paulo;SãoPaulo;São Paulo;0;1;0;30;Branca;Ensino Médio Incompleto;36;4376070;São Paulo;0;15/08/2014;1;1;1
+134708;56;São Paulo;Carapicuiba;Bahia;0;;;34;Branca;Ensino Médio Incompleto;;6335110;Rio de Janeiro;0;15/07/2003;0;0;
+135038;33;São Paulo;São Paulo;Maranhão;0;0;0;29;Branca;Ensino Superior Incompleto;208;3033020;São Paulo;1;10/08/2021;0;1;1
+135153;50;São Paulo;São Paulo;São Paulo;0;1;1;39;Parda;Ensino Fundamental Incompleto;1184;4313000;São Paulo;1;15/04/2014;1;1;0
+135845;35;São Paulo;São Paulo;Ceará;0;0;;25;Parda;Ensino Superior Incompleto;311;2520110;São Paulo;0;15/07/2014;1;0;
+136096;37;Bahia;São Paulo;São Paulo;0;0;0;26;Preta/Negra;Ensino Superior Completo;730;1209000;São Paulo;1;12/08/2014;1;1;0
+136775;37;São Paulo;São Paulo;Pará;0;1;1;26;Parda;Ensino Médio Completo;179;1205001;São Paulo;1;09/09/2014;1;1;1
+136907;47;São Paulo;Itapevi;São Paulo;0;0;0;36;Branca;Ensino Médio Completo;264;6656500;São Paulo;0;18/08/2014;1;1;0
+137774;52;São Paulo;São Paulo;Maranhão;0;1;1;42;Branca;Ensino Médio Completo;148;1025000;São Paulo;0;15/05/2015;1;1;0
+138697;33;São Paulo;São Caetano do Sul;São Paulo;0;0;1;23;Parda;Ensino Superior Incompleto;569;9572450;São Paulo;0;15/03/2015;0;0;
+141065;46;São Paulo;São Paulo;Pernambuco;0;0;0;34;Preta/Negra;Ensino Fundamental Completo;755;1327000;São Paulo;1;13/05/2014;0;1;1
+143749;37;São Paulo;;;0;0;0;34;Parda;Ensino Fundamental Incompleto;229;1036100;Rio Grande do Sul;0;19/08/2021;0;1;0
+144266;28;São Paulo;São Paulo;Alagoas;1;0;1;21;Parda;Ensino Médio Completo;450;4025010;São Paulo;1;26/09/2018;0;1;1
+147133;35;São Paulo;São Paulo;São Paulo;0;0;1;23;Branca;Ensino Médio Completo;783;1315000;São Paulo;1;15/07/2013;0;1;1
+148941;45;São Paulo;Santos;Alagoas;0;0;0;35;Preta/Negra;Ensino Médio Completo;193;11065300;São Paulo;1;31/07/2015;1;1;0
+149871;31;São Paulo;São Paulo;Ceará;0;1;1;27;Parda;Ensino Superior Completo;737;1107000;São Paulo;1;15/07/2021;1;1;0
+151969;38;São Paulo;São Paulo;Pará;0;1;1;32;Preta/Negra;Ensino Médio Incompleto;121;2030100;São Paulo;1;20/08/2019;0;1;1
+154901;31;São Paulo;São Paulo;Amapá;1;1;1;21;Parda;Ensino Médio Completo;342;4346000;São Paulo;0;12/10/2015;0;1;1
+155054;37;São Paulo;;;0;0;0;27;Parda;Ensino Superior Incompleto;46;4335120;São Paulo;1;12/04/2015;0;1;0
+156008;28;São Paulo;São Paulo;São Paulo;0;0;;20;Branca;Ensino Médio Completo;471;4542050;São Paulo;1;15/07/2017;0;1;1
+157985;34;São Paulo;São Paulo;Amazonas;0;1;1;24;Branca;Ensino Médio Completo;650;4303000;São Paulo;0;04/08/2016;0;0;
+160028;36;São Paulo;São Paulo;Mato Grosso;0;0;0;27;Preta/Negra;Ensino Superior Incompleto;534;5876040;;0;15/07/2016;0;1;0
+161197;36;São Paulo;São Paulo;Pará;0;0;1;24;Branca;Ensino Fundamental Incompleto;147;2019000;Pará;1;15/07/2014;1;1;1
+161926;38;São Paulo;São Paulo;Rio Grande do Sul;0;1;0;19;Branca;Ensino Médio Completo;18;1532001;Rio Grande do Sul;1;15/07/2006;0;0;
+162849;37;São Paulo;são paulo;Maranhão;0;0;0;20;Preta/Negra;Ensino Fundamental Completo;429;4369080;São Paulo;1;15/08/2008;1;1;1
+163465;42;São Paulo;São Paulo;Paraná;0;0;0;26;Parda;Ensino Superior Completo;644;3068010;São Paulo;0;15/07/2009;0;1;0
+164089;40;São Paulo;São Paulo;Ceará;1;1;1;21;Branca;Ensino Fundamental Incompleto;26;5401000;São Paulo;0;15/07/2006;0;0;
+164318;29;São Paulo;São Paulo;Pará;1;1;1;20;Parda;Ensino Fundamental Incompleto;641;4161070;São Paulo;1;15/07/2016;0;0;
+164329;33;São Paulo;são paulo;Amazonas;0;0;;23;Branca;Ensino Fundamental Incompleto;261;4461100;;0;15/07/2015;0;0;
+168297;44;São Paulo;São Paulo;Pará;0;1;1;29;Branca;Ensino Fundamental Incompleto;137;1213002;São Paulo;0;09/09/2010;0;1;1
+172940;59;São Paulo;São Paulo;Bahia;0;;;32;Preta/Negra;Ensino Fundamental Incompleto;143;1318000;São Paulo;0;15/07/1998;0;1;0
+173062;34;São Paulo;São Paulo;Acre;0;0;0;28;Indigena;Ensino Médio Completo;458;2056020;;0;15/06/2019;0;1;0
+174716;29;São Paulo;Santo Andre;Amazonas;1;1;0;21;Branca;Ensino Médio Incompleto;455;9172180;São Paulo;0;15/07/2016;0;1;0
+175455;28;São Paulo;São Paulo;Pará;0;0;1;19;Branca;Ensino Fundamental Incompleto;360;4040033;São Paulo;1;03/10/2017;0;1;1
+175694;41;São Paulo;São Paulo;Pará;0;0;0;33;Branca;Ensino Superior Incompleto;1070;1212002;São Paulo;1;22/11/2016;0;1;0
+180298;45;São Paulo;São Paulo;Amazonas;0;0;0;40;Branca;Ensino Fundamental Incompleto;983;1211101;São Paulo;1;01/09/2020;0;1;1
+182179;33;São Paulo;São Paulo;São Paulo;0;1;1;25;Parda;Ensino Superior Completo;207;2210000;São Paulo;1;08/11/2017;1;1;1
+182802;28;Minas Gerais;Vespasiano;Piauí;0;1;1;20;Branca;Ensino Fundamental Incompleto;354;1304001;São Paulo;1;28/08/2017;1;1;1
+183349;28;São Paulo;São Paulo;São Paulo;0;0;1;20;Branca;Ensino Médio Incompleto;327;1246900;São Paulo;0;15/07/2017;0;0;
+184290;31;Rio Grande do Sul;Porto Alegre;Pará;0;1;1;23;Parda;;151;1046010;São Paulo;0;10/02/2017;0;0;
+185095;43;São Paulo;São Paulo;Amazonas;0;0;1;35;Parda;Ensino Superior Incompleto;405;1327000;São Paulo;0;24/10/2017;0;1;0
+186520;32;São Paulo;são paulo;Amazonas;0;0;1;25;Parda;Ensino Fundamental Incompleto;462;1220010;São Paulo;1;30/11/2017;1;0;
+188517;33;São Paulo;;;0;0;0;24;Branca;Ensino Médio Completo;440;4121000;São Paulo;0;02/04/2016;0;1;1
+189520;27;São Paulo;São Paulo;São Paulo;0;0;0;20;Parda;Ensino Médio Completo;481;2017000;São Paulo;0;28/03/2018;0;1;0
+191041;27;São Paulo;São Paulo;Sergipe;0;0;0;25;Parda;Ensino Médio Completo;693;1545040;São Paulo;0;14/04/2023;0;1;1
+192184;25;São Paulo;São Paulo;Sergipe;0;0;1;18;Branca;Ensino Médio Incompleto;433;1530000;São Paulo;1;15/11/2017;1;1;1
+192818;29;São Paulo;São Paulo;Alagoas;0;0;0;22;Parda;Ensino Médio Completo;349;2013070;São Paulo;0;14/05/2018;0;1;0
+195046;33;São Paulo;São Paulo;São Paulo;0;1;1;20;Preta/Negra;Ensino Superior Completo;290;8370160;São Paulo;0;15/07/2012;0;0;
+196330;44;São Paulo;São Paulo;São Paulo;0;0;0;37;Parda;Ensino Médio Completo;395;4812390;São Paulo;0;25/04/2018;1;1;0
+196454;31;São Paulo;São Paulo ;Pernambuco;0;0;0;26;Parda;Ensino Fundamental Completo;276;1318000;São Paulo;0;21/09/2020;0;1;1
+196531;36;São Paulo;São Paulo;Maranhão;0;1;1;30;Parda;Ensino Médio Completo;99;1209001;São Paulo;1;17/10/2018;0;1;0
+196630;32;São Paulo;São Paulo;Pará;0;0;0;32;Parda;Ensino Fundamental Incompleto;205;1033001;São Paulo;0;24/06/2025;0;1;1
+197473;26;São Paulo;São Paulo;Amazonas;0;1;1;19;Parda;Ensino Médio Incompleto;987;4327180;São Paulo;1;15/07/2018;1;1;0
+197528;37;São Paulo;são paulo;São Paulo;0;0;0;33;Indigena;Ensino Médio Incompleto;409;3210000;São Paulo;0;10/07/2021;1;1;0
+197803;31;São Paulo;São Paulo;São Paulo;0;1;1;22;Preta/Negra;Ensino Fundamental Completo;229;8441000;São Paulo;0;15/07/2016;0;1;1
+197842;29;São Paulo;São Paulo;Ceará;0;0;0;22;Branca;Ensino Médio Completo;343;1306000;Rio Grande do Sul;0;20/05/2018;0;0;
+198000;55;São Paulo;Sao Paulo;Pernambuco;0;0;0;48;Branca;Ensino Fundamental Incompleto;514;1048000;São Paulo;1;10/03/2018;0;1;0
+199059;28;São Paulo;São Paulo;Maranhão;0;0;1;17;Branca;Ensino Médio Completo;520;4320040;São Paulo;0;15/07/2014;0;1;0
+199286;43;São Paulo;São Paulo;Amazonas;1;1;1;35;Branca;Ensino Médio Completo;375;4327180;Amazonas;1;15/05/2017;0;1;0
+199329;25;São Paulo;São Paulo;Amazonas;0;0;1;17;Parda;Ensino Médio Completo;40;4121000;Amazonas;0;19/07/2017;0;1;1
+199746;41;São Paulo;São Paulo;Amapá;0;1;0;34;Parda;Ensino Fundamental Incompleto;95;2248001;São Paulo;0;11/06/2018;1;1;0
+199758;56;São Paulo;Magda;São Paulo;0;1;1;56;Parda;Ensino Médio Incompleto;121;4308001;;1;26/06/2025;0;1;1
+199790;48;São Paulo;São Paulo;São Paulo;;;0;41;Branca;Ensino Médio Completo;323;4534013;São Paulo;1;12/06/2018;0;1;1
+200459;32;São Paulo;São Paulo;Pará;0;1;1;21;Indigena;Ensino Médio Incompleto;199;5042000;São Paulo;1;15/01/2015;1;1;0
+201883;42;São Paulo;São Paulo;Pernambuco;0;;0;32;Preta/Negra;Ensino Fundamental Incompleto;92;5663000;São Paulo;0;15/07/2015;0;1;0
+202902;27;São Paulo;São Paulo;Piauí;0;;0;22;Branca;Ensino Superior Incompleto;403;1221030;São Paulo;0;26/03/2021;0;0;
+203265;49;São Paulo;São Paulo;São Paulo;0;;0;43;Parda;Ensino Fundamental Incompleto;689;1121000;São Paulo;1;13/02/2019;0;0;
+204748;41;São Paulo;São Paulo;Minas Gerais;0;1;1;24;Amarela;Ensino Fundamental Completo;363;1305100;;1;15/07/2008;0;1;1
+205286;30;São Paulo;São Caetano do Sul;Pará;0;;1;20;Branca;Ensino Médio Incompleto;179;9530240;São Paulo;0;15/07/2015;0;1;0
+205787;30;São Paulo;São Paulo;São Paulo;0;;0;23;Parda;Ensino Médio Incompleto;652;4846670;São Paulo;0;04/10/2019;1;1;0
+208851;37;São Paulo;São Paulo;Rio de Janeiro;0;;0;32;Parda;Ensino Médio Incompleto;889;2254000;São Paulo;1;17/01/2020;0;1;0
+209084;36;São Paulo;São Paulo;Maranhão;0;1;1;32;Parda;Ensino Médio Incompleto;305;1205010;São Paulo;1;20/05/2021;0;1;0
+209094;37;São Paulo;São Paulo;Rio de Janeiro;1;1;1;22;Parda;Ensino Fundamental Incompleto;650;5663000;Rio de Janeiro;1;17/05/2010;0;1;0
+209861;48;São Paulo;São Paulo;São Paulo;0;1;1;19;Parda;Ensino Médio Incompleto;2;1539010;São Paulo;0;15/07/1996;0;1;0
+210284;35;São Paulo;Osasco;Ceará;0;;0;29;Parda;Pós Graduação ;184;6238150;São Paulo;0;30/07/2019;1;1;0
+210892;26;São Paulo;São Paulo;Amazonas;0;1;1;18;Parda;Ensino Médio Completo;515;1328010;Amazonas;0;15/07/2017;0;0;
+212362;51;São Paulo;São Paulo;São Paulo;0;;0;40;Parda;Ensino Fundamental Incompleto;343;4470185;São Paulo;0;27/10/2014;0;1;1
+212723;32;São Paulo;São Paulo;Maranhão;0;;0;20;Parda;Ensino Fundamental Completo;1467;1107010;Maranhão;0;15/07/2013;0;1;1
+213169;26;São Paulo;São Paulo;Minas Gerais;1;1;0;21;Parda;Ensino Médio Incompleto;607;4414140;São Paulo;0;25/09/2019;1;1;0
+216172;34;São Paulo;São Paulo;Amazonas;0;;0;26;Parda;Ensino Superior Incompleto;109;4121020;Amazonas;1;15/12/2017;0;1;0
+217217;42;São Paulo;São Paulo;São Paulo;0;;0;31;Branca;Ensino Fundamental Incompleto;493;4430220;São Paulo;0;18/04/2014;0;0;
+217291;31;São Paulo;São Paulo;Minas Gerais;0;;0;26;Parda;Ensino Médio Incompleto;419;1327000;São Paulo;1;20/01/2020;0;1;1
+218545;39;São Paulo;São Paulo;Pernambuco;0;;1;33;Parda;Ensino Médio Completo;100;1307001;Pernambuco;0;21/05/2019;0;1;0
+219512;36;São Paulo;São Paulo;Ceará;1;1;1;31;Branca;Ensino Médio Completo;649;6110260;São Paulo;1;17/02/2020;1;1;1
+219930;42;São Paulo;São Paulo;Minas Gerais;0;;0;33;Parda;Ensino Superior Completo;360;1323010;Rio de Janeiro;0;15/04/2017;0;0;
+220274;31;São Paulo;São Paulo;Bahia;1;1;1;22;Parda;Ensino Médio Incompleto;181;4143010;São Paulo;1;15/07/2015;0;1;0
+220482;29;São Paulo;São Paulo;Rio de Janeiro;0;;0;22;Parda;Ensino Superior Completo;395;4051070;Rio de Janeiro;0;15/07/2018;0;0;
+221521;29;São Paulo;São Paulo;Rio de Janeiro;0;;1;19;Preta/Negra;Ensino Superior Incompleto;593;4145010;Rio de Janeiro;1;20/10/2015;0;0;
+221610;53;São Paulo;São Paulo;São Paulo;1;1;1;28;Preta/Negra;Ensino Fundamental Completo;72;4121000;São Paulo;0;15/07/2000;0;0;
+221766;35;São Paulo;São Paulo;São Paulo;0;1;0;30;Branca;Ensino Médio Completo;179;4236010;São Paulo;0;14/07/2020;0;0;
+222520;29;São Paulo;São Paulo;São Paulo;0;;1;24;Parda;Ensino Médio Incompleto;645;4057000;São Paulo;0;08/05/2020;0;1;1
+222584;27;São Paulo;São Paulo;São Paulo;1;1;0;20;Parda;Ensino Médio Incompleto;597;3040020;São Paulo;0;15/07/2018;0;1;1
+222690;29;São Paulo;São Paulo;Pará;0;;0;24;Parda;Ensino Médio Incompleto;310;3033020;São Paulo;1;08/11/2020;0;1;0
+223640;57;São Paulo;São Paulo;Bahia;0;;1;21;Branca;Ensino Médio Completo;804;1042020;;1;15/07/1989;1;1;0
+224842;40;São Paulo;São Paulo;Amazonas;0;;0;25;Branca;Ensino Médio Completo;418;1308020;Amazonas;0;15/07/2011;0;0;
+224972;40;São Paulo;São Paulo;Pará;1;1;1;35;Preta/Negra;Ensino Médio Incompleto;658;2036022;São Paulo;1;27/10/2020;0;0;
+227095;49;São Paulo;SÃO PAULO;Amazonas;0;;0;36;Amarela;Ensino Fundamental Incompleto;680;1327000;São Paulo;1;24/09/2012;0;1;1
+229727;37;São Paulo;São Paulo;São Paulo;0;;;32;Parda;Ensino Médio Completo;478;4377220;São Paulo;0;04/09/2021;0;1;0
+231000;30;São Paulo;São Paulo;Rio de Janeiro;0;;0;23;Parda;Ensino Superior Incompleto;565;1545040;São Paulo;1;04/05/2019;0;1;0
+231289;42;São Paulo;SÃO PAULO;Bahia;0;;;31;Amarela;Pós Graduação ;898;4021051;Bahia;1;15/07/2014;0;1;1
+231855;38;São Paulo;São Paulo;Ceará;0;;0;32;Branca;Ensino Médio Completo;385;4408080;São Paulo;1;15/07/2019;0;1;1
+236363;25;São Paulo;São Paulo;Bahia;0;1;1;21;Parda;Ensino Médio Completo;339;455003;Sergipe;0;15/04/2021;0;0;
+237203;31;São Paulo;São Paulo;Maranhão;1;1;1;24;Branca;Ensino Médio Completo;398;1321001;Amazonas;0;15/07/2018;0;1;1
+238196;24;São Paulo;São Paulo;Amazonas;0;;1;21;Parda;Ensino Médio Completo;482;1220000;São Paulo;0;03/04/2022;0;1;0
+238967;40;São Paulo;São Paulo;Pará;0;;1;30;Branca;Ensino Fundamental Incompleto;262;4121000;;1;07/01/2015;0;1;0
+239291;48;São Paulo;São Paulo;Amazonas;1;1;1;24;Parda;Sem escolaridade;113;8577770;Amazonas;1;15/01/2001;0;1;0
+239616;51;São Paulo;São Paulo;São Paulo;;;0;24;Preta/Negra;Ensino Fundamental Completo;999;4016030;;0;15/03/1999;0;1;0
+240002;35;São Paulo;são paulo;Minas Gerais;0;1;1;26;Parda;Ensino Fundamental Incompleto;561;1538000;São Paulo;0;15/07/2016;0;1;0
+240253;30;São Paulo;São Paulo;Rio Grande do Norte;1;;1;27;Branca;Sem escolaridade;216;4119062;São Paulo;1;02/11/2022;1;1;1
+241267;36;São Paulo;São Paulo;Minas Gerais;0;1;1;25;Branca;Ensino Médio Completo;497;1221000;Minas Gerais;1;15/07/2014;0;1;0
+242227;48;São Paulo;São Paulo;Ceará;0;1;0;41;Branca;Ensino Médio Completo;850;4113040;São Paulo;1;15/07/2018;0;0;
+242390;31;São Paulo;São Paulo;Amazonas;0;;1;23;Preta/Negra;Ensino Médio Incompleto;482;2066031;Goiás;1;30/11/2017;0;1;1
+243137;24;São Paulo;São Paulo;Amazonas;0;1;1;21;Branca;Ensino Fundamental Incompleto;544;4119001;São Paulo;0;13/05/2022;1;1;0
+244544;29;São Paulo;São Paulo;Rio Grande do Norte;0;1;;20;Branca;Ensino Médio Incompleto;104;1324001;Rio Grande do Norte;0;15/07/2016;0;0;
+245205;27;São Paulo;São Paulo;Pará;1;1;1;19;Branca;Ensino Fundamental Incompleto;454;3059001;São Paulo;1;15/07/2017;0;1;0
+246340;20;São Paulo;São Paulo;Pará;1;;1;17;Parda;Ensino Médio Incompleto;624;4121020;São Paulo;1;08/04/2022;1;1;0
+246606;29;São Paulo;São Paulo;Paraíba;0;;0;27;Parda;Ensino Médio Incompleto;394;4319000;São Paulo;1;24/10/2022;1;1;0
+247050;33;São Paulo;São Paulo;Ceará;0;;0;18;Branca;Ensino Fundamental Completo;832;1425080;;0;15/07/2010;0;1;1
+247195;32;São Paulo;Sao Paulo;Amazonas;0;;0;30;Branca;Ensino Superior Incompleto;162;1046010;São Paulo;0;09/06/2023;0;0;
+247201;30;São Paulo;São Paulo;Acre;0;;0;26;Preta/Negra;Ensino Fundamental Completo;545;9015640;Goiás;1;15/07/2021;1;1;0
+247286;37;São Paulo;franco da rocha;Pará;0;;0;34;Parda;Ensino Médio Incompleto;440;7810690;São Paulo;1;15/08/2022;1;1;0
+247694;36;São Paulo;São Paulo;Amazonas;0;;0;22;Amarela;Ensino Superior Incompleto;695;1327000;Amazonas;0;15/07/2011;0;1;1
+248754;32;São Paulo;São Paulo;São Paulo;1;;1;29;Parda;Ensino Médio Completo;703;5686050;São Paulo;0;27/10/2022;1;1;0
+249242;41;São Paulo;São Paulo;Pernambuco;0;;0;38;Branca;Ensino Médio Completo;361;4127000;São Paulo;1;16/11/2022;0;1;1
+249445;47;São Paulo;São Paulo;Alagoas;0;;0;45;Branca;Ensino Fundamental Incompleto;657;8235190;São Paulo;1;21/11/2022;0;1;1
+250417;26;São Paulo;São Paulo;Ceará;1;;1;22;Branca;Ensino Médio Incompleto;899;4028002;São Paulo;0;26/02/2022;1;1;0
+250939;30;São Paulo;Carapicuiba;Piauí;1;1;1;28;Branca;Ensino Médio Incompleto;549;6342140;São Paulo;0;01/11/2023;1;1;1
+251260;34;São Paulo;São Paulo;São Paulo;0;;0;29;Parda;Ensino Médio Completo;909;1317000;;0;15/07/2021;0;1;0
+251295;34;São Paulo;São Paulo;São Paulo;0;;0;31;Preta/Negra;Ensino Médio Completo;136;3728200;São Paulo;0;17/12/2022;1;1;0
+251296;30;São Paulo;São Paulo;Pará;0;;1;28;Parda;Ensino Fundamental Incompleto;265;1140001;São Paulo;1;23/01/2023;1;1;0
+252290;32;São Paulo;São Paulo;São Paulo;0;;0;30;Parda;Ensino Superior Completo;653;4139060;São Paulo;0;12/01/2022;0;0;
+252339;21;São Paulo;São Paulo;São Paulo;1;;1;19;Branca;Ensino Fundamental Incompleto;472;2212060;São Paulo;0;23/02/2023;1;1;0
+253184;31;São Paulo;São Paulo;Rio de Janeiro;0;1;1;27;Parda;Ensino Fundamental Incompleto;917;235010;Rio de Janeiro;0;15/07/2021;0;1;0
+253313;32;São Paulo;São Paulo;São Paulo;0;;0;27;Parda;Ensino Fundamental Completo;187;1020010;Rio de Janeiro;0;01/12/2021;0;1;0
+253559;30;São Paulo;São Paulo;Amazonas;0;;0;28;Parda;Ensino Médio Incompleto;210;4126070;São Paulo;0;28/03/2023;1;1;0
+253877;36;São Paulo;São Paulo;Pará;;;;29;Branca;Ensino Fundamental Incompleto;349;2036022;São Paulo;0;15/07/2018;0;0;
+255899;31;São Paulo;São Paulo;Bahia;0;;1;18;Parda;Ensino Fundamental Completo;596;447020;Bahia;0;15/07/2013;0;0;
+257008;38;São Paulo;São Paulo;São Paulo;0;;0;36;Branca;Ensino Médio Completo;1073;1517000;São Paulo;0;17/07/2023;0;1;0
+257027;31;Minas Gerais;Santa Luzia;Bahia;1;;1;29;Parda;Ensino Médio Incompleto;674;33140840;São Paulo;0;17/07/2023;0;1;0
+257364;21;São Paulo;São Paulo;Roraima;0;;1;19;Branca;Ensino Superior Completo;595;1508010;São Paulo;0;25/07/2023;1;1;0
+257711;32;São Paulo;São Paulo;Acre;0;;1;30;Branca;Ensino Fundamental Completo;132;4427020;São Paulo;1;08/07/2023;1;1;0
+257921;45;São Paulo;São Paulo;Paraná;0;;0;33;Parda;Ensino Médio Incompleto;457;3050020;;1;15/07/2013;0;1;0
+257924;31;São Paulo;São Paulo;Bahia;0;;;19;Branca;Ensino Médio Completo;714;5415050;;1;15/07/2013;0;0;
+258068;25;São Paulo;São Paulo;Amazonas;0;1;1;21;Branca;Ensino Fundamental Incompleto;661;4194260;São Paulo;1;15/01/2022;1;1;1
+258069;27;São Paulo;são paulo;Pará;0;;0;24;Branca;Ensino Médio Incompleto;264;2727000;São Paulo;1;15/07/2022;1;1;0
+258298;29;São Paulo;São Paulo;Goiás;0;;0;27;Parda;Ensino Médio Completo;459;13250000;São Paulo;0;24/08/2023;0;0;
+258376;31;São Paulo;São Paulo;Paraná;0;;0;30;Parda;Ensino Superior Incompleto;665;6901740;São Paulo;0;28/08/2023;1;1;0
+258536;29;São Paulo;São Paulo;Bahia;0;;0;27;Parda;Ensino Médio Completo;479;5567040;São Paulo;0;30/08/2023;0;1;1
+259836;29;São Paulo;São Paulo;Ceará;0;;0;27;Branca;Ensino Médio Incompleto;586;1512040;São Paulo;0;09/06/2023;1;1;0
+259868;25;São Paulo;São Paulo;Maranhão;0;;0;24;Branca;Ensino Médio Completo;596;1318002;São Paulo;0;07/11/2024;0;1;0
+260635;52;São Paulo;São Paulo;São Paulo;0;;0;39;Parda;Ensino Fundamental Incompleto;498;4119062;;0;15/07/2012;0;1;0
+260684;21;São Paulo;São Paulo;Acre;0;;0;20;Branca;Ensino Médio Completo;463;4126070;São Paulo;0;13/11/2023;1;1;0
+261654;30;São Paulo;São Paulo;São Paulo;0;;0;23;Branca;Ensino Superior Incompleto;193;1202001;São Paulo;0;30/10/2018;1;1;0
+262659;38;São Paulo;São Paulo;Minas Gerais;1;;1;17;Parda;Ensino Fundamental Incompleto;429;1504010;;0;15/07/2004;0;1;0
+265124;27;São Paulo;Americanópolis;Distrito Federal;1;;1;26;Branca;Ensino Médio Completo;248;4427020;São Paulo;1;04/09/2024;0;1;0
+265436;24;São Paulo;São Paulo;Rio Grande do Sul;;;0;23;Branca;Ensino Fundamental Completo;528;1316010;São Paulo;0;17/04/2024;0;0;
+265770;41;São Paulo;São Paulo;Rio de Janeiro;0;;0;32;Indigena;Ensino Superior Incompleto;186;4343040;Rio de Janeiro;0;15/06/2016;1;1;0
+267644;28;São Paulo;Sao Paulo;Minas Gerais;0;1;1;22;Branca;Ensino Médio Completo;158;0;São Paulo;0;15/07/2019;0;1;0
+267654;23;São Paulo;São Paulo;Amazonas;0;;0;22;Branca;Ensino Médio Completo;373;4119062;São Paulo;0;27/06/2024;0;0;
+267930;28;São Paulo;São Paulo;Pará;1;;1;24;Branca;Ensino Fundamental Incompleto;248;4121000;São Paulo;1;15/07/2021;0;1;0
+268140;25;São Paulo;São Paulo;Maranhão;0;;0;24;Preta/Negra;Ensino Médio Completo;304;4208001;São Paulo;0;16/07/2024;0;0;
+268977;34;São Paulo;São Paulo;Minas Gerais;0;;;29;Parda;Ensino Médio Incompleto;631;4119001;Sergipe;1;15/07/2020;0;1;1
