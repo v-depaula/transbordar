@@ -1,0 +1,11 @@
+pandas>=1.5
+numpy>=1.23
+statsmodels>=0.14
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+geopandas>=0.13
+geoplot>=0.5
+fiona>=1.9
+reportlab>=4.0
+nbformat>=5.9

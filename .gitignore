@@ -1,0 +1,35 @@
+# ── Dados de pacientes (não versionados — privacidade / LGPD) ──────────────
+# ignora arquivos de dados mas mantém data/README.md
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/Distritos/
+data/Bairros/
+data/Municipios/
+*.csv
+*.xlsx
+*.xls
+
+# ── Arquivos geoespaciais (fontes externas, recriáveis via IBGE) ────────────
+*.shp
+*.dbf
+*.prj
+*.shx
+*.cpg
+*.qpj
+
+# ── Relatórios PDF gerados (recriáveis via 05_report_generation.ipynb) ──────
+*.pdf
+
+# ── Scripts de build internos (não fazem parte do projeto publicado) ────────
+_build_notebooks.py
+_fix_paths.py
+_check_paths.py
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
