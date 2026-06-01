@@ -29,13 +29,15 @@ Identificar fatores sociodemográficos, clínicos e de tratamento associados a t
 
 ## Organização dos Notebooks
 
-| Notebook | Conteúdo |
-|----------|----------|
-| [`01_demographics.ipynb`](01_demographics.ipynb) | Distribuição de idade (atual e ao diagnóstico), raça/cor, escolaridade; OR univariados e interação raça × idade |
-| [`02_geographic_analysis.ipynb`](02_geographic_analysis.ipynb) | Mapas coropléticos da RMSP: distribuição da coorte, nadir de CD4, episódios de sífilis, dependência de substâncias, uso de silicone industrial |
-| [`03_clinical_factors.ipynb`](03_clinical_factors.ipynb) | Nadir de CD4, diagnóstico em fase AIDS, infecções oportunistas, ISTs (sífilis, HPV, HAV/HBV/HCV), saúde mental, dependência de substâncias, comorbidades |
-| [`04_arv_analysis.ipynb`](04_arv_analysis.ipynb) | OR de cada antirretroviral (ITRN, ITRNN, IP, II) para FVA/FVP/AD; análise por esquema (TDF/3TC/DTG, DTG, EFZ) |
-| [`05_report_generation.ipynb`](05_report_generation.ipynb) | Compila tabelas e figuras em relatórios PDF via ReportLab |
+> O GitHub às vezes falha ao renderizar notebooks. Use os links **nbviewer** abaixo para visualização garantida.
+
+| Notebook | Conteúdo | Visualizar |
+|----------|----------|------------|
+| `01_demographics.ipynb` | Distribuição de idade (atual e ao diagnóstico), raça/cor, escolaridade; OR univariados e interação raça × idade | [![nbviewer](https://img.shields.io/badge/nbviewer-abrir-blue?logo=jupyter)](https://nbviewer.org/github/v-depaula/transbordar/blob/main/01_demographics.ipynb) |
+| `02_geographic_analysis.ipynb` | Mapas coropléticos da RMSP: distribuição da coorte, nadir de CD4, episódios de sífilis, dependência de substâncias, uso de silicone industrial | [![nbviewer](https://img.shields.io/badge/nbviewer-abrir-blue?logo=jupyter)](https://nbviewer.org/github/v-depaula/transbordar/blob/main/02_geographic_analysis.ipynb) |
+| `03_clinical_factors.ipynb` | Nadir de CD4, diagnóstico em fase AIDS, infecções oportunistas, ISTs (sífilis, HPV, HAV/HBV/HCV), saúde mental, dependência de substâncias, comorbidades | [![nbviewer](https://img.shields.io/badge/nbviewer-abrir-blue?logo=jupyter)](https://nbviewer.org/github/v-depaula/transbordar/blob/main/03_clinical_factors.ipynb) |
+| `04_arv_analysis.ipynb` | OR de cada antirretroviral (ITRN, ITRNN, IP, II) para FVA/FVP/AD; análise por esquema (TDF/3TC/DTG, DTG, EFZ) | [![nbviewer](https://img.shields.io/badge/nbviewer-abrir-blue?logo=jupyter)](https://nbviewer.org/github/v-depaula/transbordar/blob/main/04_arv_analysis.ipynb) |
+| `05_report_generation.ipynb` | Compila tabelas e figuras em relatórios PDF via ReportLab | [![nbviewer](https://img.shields.io/badge/nbviewer-abrir-blue?logo=jupyter)](https://nbviewer.org/github/v-depaula/transbordar/blob/main/05_report_generation.ipynb) |
 
 > Execute os notebooks em ordem. O notebook 05 depende das imagens geradas pelos anteriores.
 
